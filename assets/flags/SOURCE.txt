@@ -1,0 +1,1 @@
+Flag SVGs from country-flag-icons 1.6.20 (MIT), package 3x2 directory. All files are stored locally for offline use.

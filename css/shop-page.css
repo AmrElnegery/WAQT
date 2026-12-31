@@ -1,0 +1,208 @@
+/* Shop page only: catalog layout and source-matched filter drawer. */
+body[data-page="shop"] #app {
+  min-height: 60vh;
+  padding-bottom: 60px;
+  background: #fcfcfd;
+}
+
+body[data-page="shop"] .shop-catalog {
+  width: 100%;
+  margin: 0 auto;
+}
+
+body[data-page="shop"] .shop-catalog-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 20px 0 18px;
+}
+
+body[data-page="shop"] .shop-catalog-title h1 {
+  margin: 0;
+  color: #252a31;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+body[data-page="shop"] .shop-catalog-title p {
+  margin: 3px 0 0;
+  color: #667085;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+body[data-page="shop"] .shop-catalog-controls {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+body[data-page="shop"] .shop-catalog-controls > .filter-button {
+  min-width: 88px;
+  min-height: 40px;
+  border-radius: 4px;
+  background: #111;
+  color: #fff;
+  font-weight: 600;
+}
+
+body[data-page="shop"] .shop-catalog-controls > .filter-button:hover,
+body[data-page="shop"] .shop-catalog-controls > .filter-button[aria-expanded="true"] {
+  background: #28282d;
+  border-color: #28282d;
+}
+
+body[data-page="shop"] .shop-sort-label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #667085;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+body[data-page="shop"] .shop-sort-label .select {
+  min-width: 180px;
+  min-height: 40px;
+  border-radius: 4px;
+  background: #fafbfc;
+  color: #252a31;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+body[data-page="shop"] #shop-grid {
+  width: 100%;
+}
+
+body[data-page="shop"] .shop-catalog-grid .product-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  padding: 40px 0 50px;
+}
+
+body[data-page="shop"] .filter-scrim {
+  z-index: 2999;
+}
+
+body[data-page="shop"] .filter-panel {
+  top: 0;
+  right: 0;
+  z-index: 3000;
+  width: min(90vw, 340px);
+  height: 100%;
+  margin: 0;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  overflow-y: auto;
+  border: 0;
+  border-radius: 0;
+  background: #fff;
+  box-shadow: 2px 0 4px rgba(0, 0, 0, .2);
+}
+
+body[data-page="shop"] .filter-panel[hidden] {
+  display: none !important;
+}
+
+body[data-page="shop"] .filter-head {
+  min-height: 68px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #eee;
+  color: #252a31;
+  font-size: 16px;
+}
+
+body[data-page="shop"] .filter-accordion {
+  padding: 15px 0;
+  border-bottom: 0;
+  color: #252a31;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+body[data-page="shop"] .filter-choices {
+  border-bottom: 1px solid #eee;
+  color: #252a31;
+  font-size: 12px;
+}
+
+body[data-page="shop"] .filter-choices input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: #111;
+}
+
+body[data-page="shop"] .filter-actions {
+  margin-top: auto;
+}
+
+body[data-page="shop"] .filter-actions .btn {
+  border-radius: 4px;
+}
+
+body[data-page="shop"] .filter-actions > button:last-child {
+  border-radius: 4px;
+  color: #5f738c;
+}
+
+@media (max-width: 900px) {
+  body[data-page="shop"] .shop-catalog-grid .product-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+  }
+}
+
+@media (max-width: 767px) {
+  body[data-page="shop"] .shop-catalog-head {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  body[data-page="shop"] .shop-catalog-controls {
+    width: 100%;
+    justify-content: space-between;
+    gap: 10px;
+  }
+
+  body[data-page="shop"] .shop-sort-label {
+    gap: 6px;
+    font-size: 12px;
+  }
+
+  body[data-page="shop"] .shop-sort-label .select {
+    min-width: 150px;
+    max-width: 52vw;
+    padding-inline: 8px;
+    font-size: 12px;
+  }
+
+  body[data-page="shop"] .shop-catalog-grid .product-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    padding: 26px 0 36px;
+  }
+
+  }
+
+@media (max-width: 380px) {
+  body[data-page="shop"] .shop-catalog-grid .product-grid {
+    gap: 12px;
+  }
+
+  }
+
+@media (prefers-reduced-motion: reduce) {
+  body[data-page="shop"] .filter-panel,
+  body[data-page="shop"] .product-card,
+  body[data-page="shop"] .product-card img {
+    animation: none !important;
+    transition: none !important;
+  }
+}

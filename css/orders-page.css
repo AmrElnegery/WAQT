@@ -1,0 +1,136 @@
+/* Orders page styling is scoped to its own page root; account shell styles are shared. */
+.orders-page {
+  padding: 32px 0 58px;
+  direction: rtl;
+  color: #252a31;
+}
+
+.orders-page .account-shell {
+  grid-template-columns: minmax(230px, 1fr) minmax(0, 3fr);
+}
+
+.orders-content {
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.orders-content > h1 {
+  margin: 0 0 16px;
+  color: #252a31;
+  font-size: 23px;
+  font-weight: 700;
+  line-height: 1.45;
+}
+
+.orders-table-wrap {
+  overflow-x: auto;
+  border-radius: 8px;
+  box-shadow: 0 4px 14px rgba(16, 24, 40, 0.07);
+}
+
+.orders-table {
+  min-width: 720px;
+  overflow: hidden;
+  border: 1px solid #e5e6ea;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.orders-table-header {
+  display: grid;
+  grid-template-columns: minmax(105px, 0.8fr) minmax(120px, 1fr) minmax(105px, 0.9fr) minmax(112px, 1fr) minmax(145px, 1.3fr) minmax(95px, 0.7fr);
+}
+
+.orders-table-heading {
+  min-height: 52px;
+  padding: 13px 12px;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid #e5e6ea;
+  background: #fff;
+  color: #667085;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.orders-empty-state > div {
+  min-height: 154px;
+  padding: 24px;
+  display: grid;
+  place-items: center;
+  background: #fff;
+  color: #667085;
+  font-size: 13px;
+  line-height: 1.8;
+  text-align: center;
+}
+
+.orders-empty-state p {
+  max-width: 420px;
+  margin: 0;
+}
+
+.orders-page .account-sidebar-note {
+  margin-top: 12px;
+}
+
+.orders-page button:focus-visible,
+.orders-page a:focus-visible {
+  outline: 2px solid #414955;
+  outline-offset: 2px;
+}
+
+@media (max-width: 760px) {
+  .orders-page {
+    padding: 22px 0 42px;
+  }
+
+  .orders-page .account-shell {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .orders-page .account-sidebar {
+    padding: 10px;
+  }
+
+  .orders-page .account-navigation {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .orders-table-wrap {
+    overflow: visible;
+    box-shadow: none;
+  }
+
+  .orders-table {
+    min-width: 0;
+    display: block;
+    overflow: visible;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+  }
+
+  .orders-table-header {
+    display: none;
+  }
+
+  .orders-empty-state > div {
+    min-height: 130px;
+    padding: 22px 16px;
+    border: 1px solid #e5e6ea;
+    border-radius: 8px;
+    box-shadow: 0 4px 14px rgba(16, 24, 40, 0.06);
+  }
+}
+
+@media (max-width: 420px) {
+  .orders-content > h1 {
+    font-size: 21px;
+  }
+}

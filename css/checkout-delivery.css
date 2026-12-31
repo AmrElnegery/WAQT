@@ -1,0 +1,565 @@
+/* Styles for the delivery stage only. */
+#waqt-checkout-delivery {
+  --waqt-delivery-ink: #111315;
+  --waqt-delivery-muted: #71717a;
+  --waqt-delivery-line: #e5e6ea;
+  width: 100%;
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 30px 0 58px;
+  color: var(--waqt-delivery-ink);
+  direction: rtl;
+  font-family: "Cairo", Arial, sans-serif;
+}
+
+#waqt-checkout-delivery *,
+#waqt-checkout-delivery *::before,
+#waqt-checkout-delivery *::after {
+  box-sizing: border-box;
+}
+
+#waqt-checkout-delivery .waqt-delivery-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin: 0 0 18px;
+}
+
+#waqt-checkout-delivery .waqt-delivery-heading h1 {
+  margin: 0;
+  font-size: clamp(23px, 3vw, 30px);
+  font-weight: 700;
+  line-height: 1.45;
+}
+
+#waqt-checkout-delivery .waqt-delivery-back-cart {
+  color: #333;
+  font-size: 13px;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  white-space: nowrap;
+}
+
+#waqt-checkout-delivery .waqt-delivery-back-cart:hover,
+#waqt-checkout-delivery .waqt-delivery-back-step:hover {
+  color: #000;
+}
+
+#waqt-checkout-delivery .waqt-delivery-local-notice {
+  margin: 0 0 20px;
+  padding: 9px 12px;
+  border: 1px solid #e8e5dc;
+  border-radius: 8px;
+  background: #fbfaf6;
+  color: #685f4b;
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+#waqt-checkout-delivery .waqt-delivery-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 350px;
+  grid-template-areas: "main summary";
+  gap: 26px;
+  align-items: start;
+}
+
+#waqt-checkout-delivery .waqt-delivery-main {
+  display: grid;
+  grid-area: main;
+  gap: 18px;
+  min-width: 0;
+}
+
+#waqt-checkout-delivery .waqt-delivery-panel,
+#waqt-checkout-delivery .waqt-delivery-summary {
+  min-width: 0;
+  border: 1px solid var(--waqt-delivery-line);
+  border-radius: 12px;
+  background: #fff;
+}
+
+#waqt-checkout-delivery .waqt-delivery-panel {
+  padding: 20px;
+}
+
+#waqt-checkout-delivery .waqt-delivery-panel-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 0 0 15px;
+}
+
+#waqt-checkout-delivery .waqt-delivery-panel-heading h2,
+#waqt-checkout-delivery .waqt-delivery-summary h2 {
+  margin: 0;
+  color: #202124;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+#waqt-checkout-delivery .waqt-delivery-destination {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 14px;
+  align-items: start;
+  padding: 15px;
+  border: 1px solid var(--waqt-delivery-line);
+  border-radius: 9px;
+  background: #fff;
+}
+
+#waqt-checkout-delivery .waqt-delivery-destination-copy {
+  display: grid;
+  gap: 5px;
+  min-width: 0;
+}
+
+#waqt-checkout-delivery .waqt-delivery-destination-copy strong {
+  font-size: 13px;
+  font-weight: 700;
+}
+
+#waqt-checkout-delivery .waqt-delivery-destination-copy span,
+#waqt-checkout-delivery .waqt-delivery-destination-copy bdi {
+  color: #5f6368;
+  font-size: 12px;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+
+#waqt-checkout-delivery .waqt-delivery-back-step {
+  align-self: start;
+  padding: 7px 10px;
+  border: 1px solid #dedfe3;
+  border-radius: 7px;
+  background: #fff;
+  color: #333;
+  font: 600 11px "Cairo", Arial, sans-serif;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+#waqt-checkout-delivery .waqt-delivery-empty-address {
+  margin: 0;
+  padding: 14px;
+  border: 1px dashed #d4d5d9;
+  border-radius: 8px;
+  color: var(--waqt-delivery-muted);
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+#waqt-checkout-delivery .waqt-delivery-regions {
+  display: grid;
+  gap: 9px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+#waqt-checkout-delivery .waqt-delivery-regions legend {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  clip-path: inset(50%);
+}
+
+#waqt-checkout-delivery .waqt-delivery-region-option {
+  position: relative;
+  display: grid;
+  grid-template-columns: 16px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+  min-height: 58px;
+  padding: 11px 14px;
+  border: 1px solid var(--waqt-delivery-line);
+  border-radius: 9px;
+  background: #fff;
+  cursor: pointer;
+  transition: border-color .18s ease, background .18s ease, box-shadow .18s ease;
+}
+
+#waqt-checkout-delivery .waqt-delivery-region-option:focus-within {
+  outline: 3px solid rgba(17, 19, 21, .24);
+  outline-offset: 2px;
+  border-color: #17191b;
+}
+
+#waqt-checkout-delivery .waqt-delivery-region-option:hover {
+  border-color: #b9bbc0;
+  background: #fafafa;
+}
+
+#waqt-checkout-delivery .waqt-delivery-region-option.is-selected {
+  border-color: #17191b;
+  background: #fcfcfc;
+  box-shadow: inset 0 0 0 1px #17191b;
+}
+
+#waqt-checkout-delivery .waqt-delivery-region-option input {
+  width: 16px;
+  height: 16px;
+  margin: 0;
+  accent-color: #111315;
+  flex: 0 0 auto;
+}
+
+#waqt-checkout-delivery .waqt-delivery-region-name {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+}
+
+#waqt-checkout-delivery .waqt-delivery-region-name strong {
+  color: #262626;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+#waqt-checkout-delivery .waqt-delivery-region-name small {
+  min-width: 0;
+  color: #71717a;
+  font-size: 10px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+#waqt-checkout-delivery .waqt-delivery-region-price {
+  color: #3f3f46;
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+#waqt-checkout-delivery .waqt-delivery-region-status {
+  min-height: 1.6em;
+  margin: 11px 0 0;
+  color: var(--waqt-delivery-muted);
+  font-size: 11px;
+  line-height: 1.7;
+}
+#waqt-checkout-delivery .waqt-delivery-summary {
+  grid-area: summary;
+  position: sticky;
+  top: 16px;
+  padding: 19px;
+  box-shadow: 0 8px 24px rgba(20, 20, 23, .04);
+}
+
+#waqt-checkout-delivery .waqt-delivery-summary h2 {
+  margin-bottom: 15px;
+}
+
+#waqt-checkout-delivery .waqt-delivery-order-items {
+  display: grid;
+  gap: 11px;
+  max-height: 280px;
+  margin: 0 0 14px;
+  padding: 0 0 14px;
+  overflow-y: auto;
+  border-bottom: 1px solid var(--waqt-delivery-line);
+  list-style: none;
+}
+
+#waqt-checkout-delivery .waqt-delivery-order-item {
+  display: grid;
+  grid-template-columns: 50px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 9px;
+}
+
+#waqt-checkout-delivery .waqt-delivery-order-item img {
+  display: block;
+  width: 50px;
+  height: 54px;
+  border-radius: 7px;
+  background: #f5f5f5;
+  object-fit: contain;
+}
+
+#waqt-checkout-delivery .waqt-delivery-order-product {
+  display: grid;
+  gap: 3px;
+  min-width: 0;
+}
+
+#waqt-checkout-delivery .waqt-delivery-order-product strong {
+  overflow: hidden;
+  color: #222;
+  font-size: 11px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+#waqt-checkout-delivery .waqt-delivery-order-product small {
+  color: #777;
+  font-size: 10px;
+}
+
+#waqt-checkout-delivery .waqt-delivery-order-item bdi {
+  color: #333;
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+#waqt-checkout-delivery .waqt-delivery-empty-cart {
+  color: var(--waqt-delivery-muted);
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+#waqt-checkout-delivery .waqt-delivery-coupon {
+  margin: 0 0 13px;
+  padding: 0 0 13px;
+  border: 0;
+  border-bottom: 1px solid var(--waqt-delivery-line);
+}
+
+#waqt-checkout-delivery .waqt-delivery-coupon label {
+  display: block;
+  margin-bottom: 7px;
+  color: #282828;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+#waqt-checkout-delivery .waqt-delivery-coupon-row {
+  display: flex;
+  gap: 7px;
+}
+
+#waqt-checkout-delivery .waqt-delivery-coupon input {
+  width: 100%;
+  min-width: 0;
+  height: 40px;
+  padding: 8px 10px;
+  border: 1px solid #dedfe3;
+  border-radius: 7px;
+  background: #fff;
+  color: #222;
+  font: 400 12px "Cairo", Arial, sans-serif;
+  outline: none;
+}
+
+#waqt-checkout-delivery .waqt-delivery-coupon button {
+  min-width: 61px;
+  padding: 0 11px;
+  border: 1px solid #d8d9dd;
+  border-radius: 7px;
+  background: #f8f8f8;
+  color: #222;
+  font: 700 12px "Cairo", Arial, sans-serif;
+  cursor: pointer;
+}
+
+#waqt-checkout-delivery .waqt-delivery-coupon button:disabled {
+  color: #999;
+  cursor: not-allowed;
+  opacity: .65;
+}
+
+#waqt-checkout-delivery .waqt-delivery-coupon-note {
+  min-height: 1.5em;
+  margin: 6px 0 0;
+  color: #71717a;
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+#waqt-checkout-delivery .waqt-delivery-total-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 9px 0;
+  color: #646464;
+  font-size: 12px;
+}
+
+#waqt-checkout-delivery .waqt-delivery-total-row strong {
+  color: #222;
+  font-weight: 600;
+  text-align: left;
+}
+
+#waqt-checkout-delivery .waqt-delivery-grand-total {
+  margin-top: 2px;
+  padding-top: 12px;
+  border-top: 1px solid var(--waqt-delivery-line);
+  color: #202124;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+#waqt-checkout-delivery .waqt-delivery-grand-total strong {
+  font-size: 16px;
+}
+
+#waqt-checkout-delivery .waqt-delivery-pay-wrap {
+  display: grid;
+  gap: 9px;
+  margin-top: 15px;
+}
+
+#waqt-checkout-delivery .waqt-delivery-pay-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 46px;
+  padding: 10px 16px;
+  border: 1px solid #111315;
+  border-radius: 8px;
+  background: #111315;
+  color: #fff;
+  font: 700 14px "Cairo", Arial, sans-serif;
+  cursor: pointer;
+  transition: background .18s ease, transform .18s ease;
+}
+
+#waqt-checkout-delivery .waqt-delivery-pay-button:hover:not(:disabled) {
+  background: #28282d;
+  transform: translateY(-1px);
+}
+
+#waqt-checkout-delivery .waqt-delivery-pay-button:disabled {
+  cursor: not-allowed;
+  opacity: .5;
+}
+
+#waqt-checkout-delivery .waqt-delivery-pay-status {
+  min-height: 1.7em;
+  margin: 0;
+  color: var(--waqt-delivery-muted);
+  font-size: 10px;
+  line-height: 1.7;
+}
+
+#waqt-checkout-delivery .waqt-delivery-coupon-mobile {
+  display: none;
+}
+
+#waqt-checkout-delivery :focus-visible {
+  outline: 3px solid rgba(17, 19, 21, .24);
+  outline-offset: 2px;
+}
+
+@media (max-width: 900px) {
+  #waqt-checkout-delivery {
+    padding: 22px 0 44px;
+  }
+
+  #waqt-checkout-delivery .waqt-delivery-layout {
+    grid-template-columns: minmax(0, 1fr) 310px;
+    gap: 17px;
+  }
+
+  #waqt-checkout-delivery .waqt-delivery-panel,
+  #waqt-checkout-delivery .waqt-delivery-summary {
+    padding: 16px;
+  }
+}
+
+@media (max-width: 760px) {
+  #waqt-checkout-delivery {
+    padding: 18px 0 38px;
+  }
+
+  #waqt-checkout-delivery .waqt-delivery-layout {
+    display: block;
+  }
+
+  #waqt-checkout-delivery .waqt-delivery-summary {
+    position: static;
+    display: block;
+    margin-top: 14px;
+  }
+
+  #waqt-checkout-delivery .waqt-delivery-summary .waqt-delivery-coupon {
+    display: none;
+  }
+
+  #waqt-checkout-delivery .waqt-delivery-order-items {
+    max-height: none;
+    overflow: visible;
+  }
+
+  #waqt-checkout-delivery .waqt-delivery-coupon-mobile {
+    position: sticky;
+    z-index: 4;
+    top: 0;
+    display: block;
+    margin: 0 0 14px;
+    padding: 12px 14px 9px;
+    border: 1px solid var(--waqt-delivery-line);
+    border-radius: 0 0 9px 9px;
+    background: rgba(255, 255, 255, .98);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, .045);
+  }
+
+  #waqt-checkout-delivery .waqt-delivery-coupon-mobile .waqt-delivery-coupon {
+    margin: 0;
+    padding: 0;
+    border: 0;
+  }
+
+  #waqt-checkout-delivery .waqt-delivery-panel {
+    margin-bottom: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  #waqt-checkout-delivery .waqt-delivery-heading {
+    align-items: flex-start;
+  }
+
+  #waqt-checkout-delivery .waqt-delivery-heading h1 {
+    font-size: 23px;
+  }
+
+  #waqt-checkout-delivery .waqt-delivery-panel {
+    padding: 14px;
+  }
+
+  #waqt-checkout-delivery .waqt-delivery-panel-heading h2 {
+    font-size: 15px;
+  }
+
+  #waqt-checkout-delivery .waqt-delivery-destination {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  #waqt-checkout-delivery .waqt-delivery-back-step {
+    justify-self: start;
+  }
+
+  #waqt-checkout-delivery .waqt-delivery-region-option {
+    padding: 10px;
+  }
+
+  #waqt-checkout-delivery .waqt-delivery-region-name strong {
+    font-size: 12px;
+  }
+
+  #waqt-checkout-delivery .waqt-delivery-region-price {
+    font-size: 12px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #waqt-checkout-delivery *,
+  #waqt-checkout-delivery *::before,
+  #waqt-checkout-delivery *::after {
+    scroll-behavior: auto !important;
+    transition-duration: .01ms !important;
+  }
+}

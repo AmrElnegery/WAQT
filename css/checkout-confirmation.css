@@ -1,0 +1,670 @@
+/* Checkout confirmation adapted to the original WAQT payment-step layout. */
+#waqt-checkout-confirmation {
+  --waqt-confirm-ink: #111315;
+  --waqt-confirm-line: #e5e6ea;
+  --waqt-confirm-original-line: #c4cdd5;
+  width: 100%;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 30px 0 64px;
+  color: var(--waqt-confirm-ink);
+  direction: rtl;
+  font-family: "Cairo", Arial, sans-serif;
+}
+
+#waqt-checkout-confirmation *,
+#waqt-checkout-confirmation *::before,
+#waqt-checkout-confirmation *::after {
+  box-sizing: border-box;
+}
+
+#waqt-checkout-confirmation .waqt-confirmation-heading {
+  margin: 0 0 22px;
+}
+
+#waqt-checkout-confirmation .waqt-confirmation-eyebrow {
+  display: inline-block;
+  margin-bottom: 7px;
+  color: #71717a;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.4px;
+}
+
+#waqt-checkout-confirmation .waqt-confirmation-heading h1,
+#waqt-checkout-confirmation .waqt-confirmation-unavailable h1 {
+  margin: 0 0 8px;
+  color: #1c1c1c;
+  font-size: clamp(24px, 3.5vw, 32px);
+  font-weight: 800;
+  line-height: 1.45;
+}
+
+#waqt-checkout-confirmation .waqt-confirmation-heading > p,
+#waqt-checkout-confirmation .waqt-confirmation-unavailable > p {
+  max-width: 760px;
+  margin: 0;
+  color: #5f6368;
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+#waqt-checkout-confirmation .waqt-confirmation-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(250px, 1fr);
+  gap: 24px;
+  align-items: start;
+}
+
+#waqt-checkout-confirmation .waqt-confirmation-main {
+  display: grid;
+  gap: 16px;
+  min-width: 0;
+}
+
+#waqt-checkout-confirmation .waqt-confirmation-status {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin: 0;
+  padding: 15px 17px;
+  border: 1px solid var(--waqt-confirm-line);
+  border-radius: 4px;
+  background: #fafafa;
+}
+
+#waqt-checkout-confirmation .waqt-confirmation-status-mark {
+  display: grid;
+  flex: 0 0 27px;
+  width: 27px;
+  height: 27px;
+  place-items: center;
+  border-radius: 50%;
+  background: #f1f2f3;
+  color: #3f3f46;
+  font: 700 15px/1 Arial, sans-serif;
+}
+
+#waqt-checkout-confirmation .waqt-confirmation-status h2 {
+  margin: 0 0 4px;
+  color: #252525;
+  font-size: 14px;
+  font-weight: 800;
+}
+
+#waqt-checkout-confirmation .waqt-confirmation-status p {
+  margin: 0;
+  color: #5f6368;
+  font-size: 12px;
+  line-height: 1.85;
+}
+
+#waqt-checkout-confirmation .waqt-confirmation-panel,
+#waqt-checkout-confirmation .waqt-confirmation-summary {
+  min-width: 0;
+  border: 1px solid var(--waqt-confirm-original-line);
+  border-radius: 4px;
+  background: #fff;
+}
+
+#waqt-checkout-confirmation .waqt-confirmation-contact {
+  padding: 0 16px;
+}
+
+#waqt-checkout-confirmation .waqt-confirmation-info-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  min-width: 0;
+  padding: 15px 0;
+  border-bottom: 1px solid var(--waqt-confirm-line);
+}
+
+#waqt-checkout-confirmation .waqt-confirmation-info-row:last-child {
+  border-bottom: 0;
+}
+
+#waqt-checkout-confirmation .waqt-confirmation-info-copy {
+  display: grid;
+  gap: 4px;
+  min-width: 0;
+}
+
+#waqt-checkout-confirmation .waqt-confirmation-info-copy h2 {
+  margin: 0;
+  color: #71717a;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+#waqt-checkout-confirmation .waqt-confirmation-info-copy p,
+#waqt-checkout-confirmation .waqt-confirmation-info-copy bdi,
+#waqt-checkout-confirmation .waqt-confirmation-info-copy small {
+  margin: 0;
+  color: #252525;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.75;
+  overflow-wrap: anywhere;
+}
+
+#waqt-checkout-confirmation .waqt-confirmation-info-copy small {
+  color: #71717a;
+  font-size: 11px;
+  font-weight: 400;
+}
+
+#waqt-checkout-confirmation .waqt-confirmation-edit {
+  display: grid;
+  flex: 0 0 34px;
+  width: 34px;
+  height: 34px;
+  place-items: center;
+  border: 1px solid transparent;
+  border-radius: 4px;
+  color: #555;
+  text-decoration: none;
+}
+
+#waqt-checkout-confirmation .waqt-confirmation-edit:hover {
+  border-color: var(--waqt-confirm-line);
+  background: #fafafa;
+  color: #111;
+}
+
+#waqt-checkout-confirmation .waqt-confirmation-edit svg {
+  display: block;
+}
+
+#waqt-checkout-confirmation .waqt-confirmation-payment-panel {
+  padding: 16px;
+  border: 1px solid var(--waqt-confirm-original-line);
+  border-radius: 4px;
+  background: #fff;
+}
+
+#waqt-checkout-confirmation .waqt-confirmation-payment-panel > h2 {
+  margin: 0 0 13px;
+  color: #222;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+#waqt-checkout-confirmation .waqt-confirmation-payment-note,
+#waqt-checkout-confirmation .waqt-confirmation-payment-note * {
+  font-family: "Cairo", Arial, sans-serif;
+}
+
+#waqt-checkout-confirmation .waqt-confirmation-payment-note {
+  padding: 13px 14px;
+  border: 1px solid var(--waqt-confirm-original-line);
+  border-radius: 4px;
+  color: #252525;
+  direction: rtl;
+  line-height: 1.9;
+  text-align: center;
+}
+
+#waqt-checkout-confirmation .waqt-confirmation-payment-choice {
+  margin: 0;
+  font-size: 12pt;
+}
+
+#waqt-checkout-confirmation .waqt-confirmation-payment-note a {
+  display: inline-block;
+  color: #0707dc;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+#waqt-checkout-confirmation .waqt-confirmation-payment-note a:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+#waqt-checkout-confirmation .waqt-confirmation-vodafone-logo {
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  margin: 0 4px;
+  object-fit: contain;
+  vertical-align: middle;
+}
+
+#waqt-checkout-confirmation .waqt-confirmation-instapay-logo {
+  display: inline-block;
+  width: 32px;
+  height: 27px;
+  margin-inline-start: 0;
+  margin-inline-end: 4px;
+  object-fit: contain;
+  vertical-align: middle;
+}
+
+#waqt-checkout-confirmation .waqt-confirmation-payment-or {
+  margin: 3px 0;
+  font-size: 12pt;
+}
+
+#waqt-checkout-confirmation .waqt-confirmation-payment-arrow {
+  display: inline-block;
+  margin-top: 7px;
+  color: #111;
+  font: 900 32px/1 Arial, sans-serif;
+  animation: waqt-confirmation-arrow-down 1.1s ease-in-out infinite;
+}
+
+@keyframes waqt-confirmation-arrow-down {
+  0%,
+  100% {
+    transform: translateY(0);
+    opacity: .75;
+  }
+  50% {
+    transform: translateY(9px);
+    opacity: 1;
+  }
+}
+
+#waqt-checkout-confirmation .waqt-confirmation-payment-status {
+  margin: 12px 0;
+  color: #6b614b;
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+#waqt-checkout-confirmation .waqt-confirmation-button,
+#waqt-checkout-confirmation .waqt-confirmation-secondary-button {
+  display: flex;
+  width: 100%;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 16px;
+  border: 1px solid #111315;
+  border-radius: 999px;
+  background: #111315;
+  color: #fff;
+  font: 700 14px/1.4 "Cairo", Arial, sans-serif;
+  text-align: center;
+  text-decoration: none;
+  transition: background .18s ease, transform .18s ease;
+}
+
+#waqt-checkout-confirmation .waqt-confirmation-button:hover {
+  transform: translateY(-1px);
+  background: #28282d;
+}
+
+#waqt-checkout-confirmation .waqt-confirmation-back-shipping {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 42px;
+  margin-top: 10px;
+  color: #555;
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+#waqt-checkout-confirmation .waqt-confirmation-back-shipping:hover {
+  color: #111;
+}
+
+#waqt-checkout-confirmation .waqt-confirmation-summary {
+  position: sticky;
+  top: 16px;
+  padding: 16px;
+  box-shadow: 0 8px 24px rgba(20, 20, 23, .035);
+}
+
+#waqt-checkout-confirmation .waqt-confirmation-summary-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+#waqt-checkout-confirmation .waqt-confirmation-summary-heading h2 {
+  margin: 0;
+  color: #292929;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+#waqt-checkout-confirmation .waqt-confirmation-summary-heading > span {
+  color: #71717a;
+  font-size: 10px;
+}
+
+#waqt-checkout-confirmation .waqt-confirmation-items {
+  display: grid;
+  gap: 10px;
+  max-height: 370px;
+  margin: 0 0 14px;
+  padding: 8px 2px 14px;
+  overflow-y: auto;
+  border-bottom: 1px solid var(--waqt-confirm-line);
+  list-style: none;
+}
+
+#waqt-checkout-confirmation .waqt-confirmation-item {
+  display: grid;
+  grid-template-columns: 48px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 9px;
+  min-width: 0;
+}
+
+#waqt-checkout-confirmation .waqt-confirmation-item-media {
+  position: relative;
+  display: grid;
+  width: 48px;
+  height: 52px;
+  place-items: center;
+  border-radius: 4px;
+  background: #f5f5f5;
+}
+
+#waqt-checkout-confirmation .waqt-confirmation-item-media > img,
+#waqt-checkout-confirmation .waqt-confirmation-item-placeholder {
+  display: block;
+  width: 48px;
+  height: 52px;
+  border-radius: 4px;
+  object-fit: contain;
+}
+
+#waqt-checkout-confirmation .waqt-confirmation-item-placeholder {
+  display: grid;
+  place-items: center;
+  color: #777;
+  font-size: 19px;
+}
+
+#waqt-checkout-confirmation .waqt-confirmation-item-quantity {
+  position: absolute;
+  top: -5px;
+  inset-inline-end: -5px;
+  display: grid;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 4px;
+  place-items: center;
+  border-radius: 999px;
+  background: #111315;
+  color: #fff;
+  font-size: 10px;
+  line-height: 1;
+}
+
+#waqt-checkout-confirmation .waqt-confirmation-item-copy {
+  display: grid;
+  gap: 3px;
+  min-width: 0;
+}
+
+#waqt-checkout-confirmation .waqt-confirmation-item-copy strong {
+  overflow: hidden;
+  color: #242424;
+  font-size: 12px;
+  font-weight: 600;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+#waqt-checkout-confirmation .waqt-confirmation-item-copy small {
+  color: #71717a;
+  font-size: 10px;
+}
+
+#waqt-checkout-confirmation .waqt-confirmation-item > bdi {
+  color: #333;
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+#waqt-checkout-confirmation .waqt-confirmation-empty {
+  color: #777;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+#waqt-checkout-confirmation .waqt-confirmation-totals {
+  display: grid;
+  gap: 9px;
+  margin: 0;
+}
+
+#waqt-checkout-confirmation .waqt-confirmation-totals > div {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+#waqt-checkout-confirmation .waqt-confirmation-totals dt {
+  flex: 0 0 auto;
+  color: #71717a;
+  font-size: 11px;
+}
+
+#waqt-checkout-confirmation .waqt-confirmation-totals dd {
+  min-width: 0;
+  margin: 0;
+  color: #333;
+  font-size: 11px;
+  font-weight: 600;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+#waqt-checkout-confirmation .waqt-confirmation-totals dd small {
+  color: #777;
+  font-size: 10px;
+}
+
+#waqt-checkout-confirmation .waqt-confirmation-totals .waqt-confirmation-grand-total {
+  margin-top: 3px;
+  padding-top: 11px;
+  border-top: 1px solid var(--waqt-confirm-line);
+}
+
+#waqt-checkout-confirmation .waqt-confirmation-grand-total dt,
+#waqt-checkout-confirmation .waqt-confirmation-grand-total dd {
+  color: #111315;
+  font-size: 14px;
+  font-weight: 800;
+}
+
+#waqt-checkout-confirmation .waqt-confirmation-local-reference {
+  display: grid;
+  gap: 8px;
+  margin-top: 16px;
+  padding-top: 13px;
+  border-top: 1px solid var(--waqt-confirm-line);
+}
+
+#waqt-checkout-confirmation .waqt-confirmation-summary-label {
+  color: #71717a;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+#waqt-checkout-confirmation .waqt-confirmation-reference {
+  color: #222;
+  font: 700 13px/1.4 Arial, sans-serif;
+  overflow-wrap: anywhere;
+}
+
+#waqt-checkout-confirmation .waqt-confirmation-local-reference > p {
+  margin: -4px 0 0;
+  color: #777;
+  font-size: 10px;
+  line-height: 1.7;
+}
+
+#waqt-checkout-confirmation .waqt-confirmation-summary-line {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding-top: 8px;
+  border-top: 1px solid var(--waqt-confirm-line);
+  color: #71717a;
+  font-size: 10px;
+}
+
+#waqt-checkout-confirmation .waqt-confirmation-summary-line strong {
+  color: #333;
+  font-size: 10px;
+  text-align: left;
+}
+
+#waqt-checkout-confirmation .waqt-confirmation-secondary-button {
+  margin-top: 13px;
+  border-color: #e8e8e8;
+  border-radius: 7px;
+  background: #fff;
+  color: #222;
+}
+
+#waqt-checkout-confirmation .waqt-confirmation-secondary-button:hover {
+  background: #fafafa;
+}
+
+#waqt-checkout-confirmation .waqt-confirmation-footnote {
+  margin: 16px 0 0;
+  color: #777;
+  font-size: 10px;
+  line-height: 1.8;
+}
+
+#waqt-checkout-confirmation .waqt-confirmation-unavailable {
+  max-width: 650px;
+  margin: 45px auto;
+  padding: clamp(20px, 4vw, 34px);
+  border: 1px solid var(--waqt-confirm-original-line);
+  border-radius: 4px;
+  background: #fff;
+  text-align: center;
+}
+
+#waqt-checkout-confirmation .waqt-confirmation-unavailable .waqt-confirmation-button {
+  width: auto;
+  margin: 18px auto 0;
+}
+
+#waqt-checkout-confirmation :focus-visible {
+  outline: 3px solid rgba(17, 19, 21, .24);
+  outline-offset: 2px;
+}
+
+@media (max-width: 820px) {
+  #waqt-checkout-confirmation {
+    padding: 22px 0 44px;
+  }
+
+  #waqt-checkout-confirmation .waqt-confirmation-heading {
+    margin-bottom: 16px;
+  }
+
+  /* Mirror checkout.html's single-column mobile flow; place summary first
+     despite the confirmation markup keeping the main content first for desktop. */
+  #waqt-checkout-confirmation .waqt-confirmation-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas:
+      "summary"
+      "main";
+    gap: 16px;
+    align-items: start;
+    min-width: 0;
+  }
+
+  #waqt-checkout-confirmation .waqt-confirmation-summary {
+    grid-area: summary;
+    position: static;
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  #waqt-checkout-confirmation .waqt-confirmation-main {
+    grid-area: main;
+    width: 100%;
+    min-width: 0;
+  }
+
+  #waqt-checkout-confirmation .waqt-confirmation-items {
+    max-height: none;
+    overflow: visible;
+  }
+}
+
+@media (max-width: 560px) {
+  #waqt-checkout-confirmation {
+    padding: 18px 0 38px;
+  }
+
+  #waqt-checkout-confirmation .waqt-confirmation-heading h1 {
+    font-size: 24px;
+  }
+
+  #waqt-checkout-confirmation .waqt-confirmation-contact,
+  #waqt-checkout-confirmation .waqt-confirmation-payment-panel,
+  #waqt-checkout-confirmation .waqt-confirmation-summary {
+    padding: 13px;
+  }
+
+  #waqt-checkout-confirmation .waqt-confirmation-info-row {
+    align-items: flex-start;
+    gap: 8px;
+    padding: 12px 0;
+  }
+
+  #waqt-checkout-confirmation .waqt-confirmation-info-copy p,
+  #waqt-checkout-confirmation .waqt-confirmation-info-copy bdi {
+    font-size: 12px;
+  }
+
+  #waqt-checkout-confirmation .waqt-confirmation-item {
+    grid-template-columns: 42px minmax(0, 1fr) auto;
+    gap: 8px;
+  }
+
+  #waqt-checkout-confirmation .waqt-confirmation-item-media,
+  #waqt-checkout-confirmation .waqt-confirmation-item-media > img,
+  #waqt-checkout-confirmation .waqt-confirmation-item-placeholder {
+    width: 42px;
+    height: 46px;
+  }
+
+  #waqt-checkout-confirmation .waqt-confirmation-item-copy strong {
+    overflow: visible;
+    overflow-wrap: anywhere;
+    text-overflow: clip;
+    white-space: normal;
+  }
+
+  #waqt-checkout-confirmation .waqt-confirmation-status {
+    padding: 12px;
+  }
+
+  #waqt-checkout-confirmation .waqt-confirmation-payment-note {
+    padding: 11px 9px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #waqt-checkout-confirmation .waqt-confirmation-payment-arrow,
+  #waqt-checkout-confirmation .waqt-confirmation-button,
+  #waqt-checkout-confirmation .waqt-confirmation-secondary-button {
+    animation: none;
+    transition: none;
+  }
+}

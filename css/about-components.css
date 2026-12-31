@@ -1,0 +1,58 @@
+/* About page styles: products CTA (markup injected from integrated-components.js) and
+   about-card typography. Linked only by pages/about.html, so selectors stay unscoped. */
+
+.waqt-about-products-wrap {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 30px;
+}
+
+.waqt-about-products-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 13px 30px;
+  min-width: 190px;
+  border-radius: 12px;
+  background: #101214;
+  color: #ffffff;
+  border: 1px solid #101214;
+  font-family: "Cairo", Arial, sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  transition:
+    background .2s ease,
+    color .2s ease,
+    transform .2s ease,
+    box-shadow .2s ease;
+}
+
+.waqt-about-products-btn:hover {
+  background: #ffffff;
+  color: #101214;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(16,18,20,.10);
+}
+
+@media (max-width: 600px) {
+  .waqt-about-products-wrap {
+    margin-top: 25px;
+  }
+
+  .waqt-about-products-btn {
+    min-width: 175px;
+    padding: 12px 25px;
+    font-size: 13px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .waqt-about-products-btn { transition: none !important; }
+}
+
+.about-card{font-size:16px;line-height:2}
+.about-card .page-heading{margin-top:7px}
+.about-card .btn{margin-top:6px}

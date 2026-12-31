@@ -1,0 +1,30 @@
+/* WAQT tokens reconciled from the supplied component references and existing site.
+   Cairo is served locally; no external font request is needed. */
+@font-face {font-family:"Cairo";src:url("../assets/fonts/Cairo-400.ttf") format("truetype");font-style:normal;font-weight:400;font-display:swap}
+@font-face {font-family:"Cairo";src:url("../assets/fonts/Cairo-500.ttf") format("truetype");font-style:normal;font-weight:500;font-display:swap}
+@font-face {font-family:"Cairo";src:url("../assets/fonts/Cairo-600.ttf") format("truetype");font-style:normal;font-weight:600;font-display:swap}
+@font-face {font-family:"Cairo";src:url("../assets/fonts/Cairo-700.ttf") format("truetype");font-style:normal;font-weight:700;font-display:swap}
+@font-face {font-family:"Cairo";src:url("../assets/fonts/Cairo-800.ttf") format("truetype");font-style:normal;font-weight:800;font-display:swap}
+@font-face {font-family:"Cairo";src:url("../assets/fonts/Cairo-900.ttf") format("truetype");font-style:normal;font-weight:900;font-display:swap}
+
+:root {
+  color-scheme: light;
+  --ink: #111315;
+  --ink-2: #3f3f46;
+  --muted: #71717a;
+  --faint: #66666f;
+  --gold: #70552a;
+  --line: #e5e6ea;
+  --paper: #ffffff;
+  --wash: #fafafa;
+  --soft: #f5f5f5;
+  --banner: #292521;
+  --red: #b42318;
+  --green: #067647;
+  --radius-sm: 8px;
+  --shadow-card: 0 18px 50px rgba(17,19,21,.07);
+  --shadow-soft: 0 8px 26px rgba(17,19,21,.05);
+  --ring: 0 0 0 4px rgba(17,17,20,.10);
+  --arabic: "Cairo", Tahoma, Arial, sans-serif;
+  --sans: "Cairo", "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
+}

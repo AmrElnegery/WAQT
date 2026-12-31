@@ -1,0 +1,18 @@
+Locally bundled payment marks
+
+1) instapay.png
+   Source: Wikimedia Commons, File:InstaPay Logo.png
+   https://commons.wikimedia.org/wiki/File:InstaPay_Logo.png
+   Author: Amrr2006
+   License: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+   License URL: https://creativecommons.org/licenses/by-sa/4.0/
+   The bundled file is the 250 × 250 PNG preview. It was not modified.
+
+2) vodafone-cash.png
+   Source: Wikimedia Commons, File:Vodafone Logo.svg
+   https://commons.wikimedia.org/wiki/File:Vodafone_Logo.svg
+   Author: Giov.c
+   Copyright status on source page: public-domain simple logo; trademark notice applies.
+   The bundled file is the 330 × 236 PNG preview. It was not modified.
+
+These are visual trademarks used only to identify the payment methods already shown in the local project. Their inclusion does not imply endorsement or affiliation.

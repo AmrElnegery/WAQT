@@ -1,0 +1,373 @@
+/* My Addresses screen only (linked by addresses.html); the account shell itself comes from
+   account-page.css, which this file intentionally overrides where the address list differs. */
+.addresses-page {
+  color: #252a31;
+}
+
+.addresses-content {
+  min-height: 260px;
+}
+
+.addresses-title-row {
+  min-height: 46px;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.addresses-title-row h1 {
+  margin: 0;
+  color: #252a31;
+  font-size: 23px;
+  font-weight: 700;
+  line-height: 1.45;
+}
+
+.addresses-add-button {
+  min-height: 42px;
+  padding-inline: 16px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  white-space: nowrap;
+}
+
+.addresses-add-button svg {
+  width: 18px;
+  height: 18px;
+  flex: 0 0 auto;
+}
+
+.addresses-add-button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.addresses-list {
+  display: grid;
+  gap: 12px;
+}
+
+.address-card {
+  padding: 18px 20px;
+  border: 1px solid #e5e6ea;
+  border-radius: 8px;
+  background: #fff;
+  transition: border-color 160ms ease, box-shadow 160ms ease;
+}
+
+.address-card:hover {
+  border-color: #d4d7dd;
+  box-shadow: 0 3px 12px rgba(16, 24, 40, 0.045);
+}
+
+.address-card-heading,
+.address-card-identity,
+.address-card-actions {
+  display: flex;
+  align-items: center;
+}
+
+.address-card-heading {
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.address-card-identity {
+  min-width: 0;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.address-card-identity h2 {
+  margin: 0;
+  color: #252a31;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.address-default-badge {
+  padding: 4px 9px;
+  border: 1px solid #e5e6ea;
+  border-radius: 999px;
+  background: #f7f8fa;
+  color: #5d6673;
+  font-size: 11px;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+
+.address-card-actions {
+  flex: 0 0 auto;
+  gap: 8px;
+}
+
+.address-edit-button,
+.address-icon-button {
+  min-width: 38px;
+  min-height: 38px;
+  border: 1px solid #e5e6ea;
+  border-radius: 6px;
+  background: #fff;
+  color: #475467;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 160ms ease, border-color 160ms ease, color 160ms ease;
+}
+
+.address-edit-button {
+  padding: 0 13px;
+}
+
+.address-icon-button {
+  display: inline-grid;
+  place-items: center;
+  color: #667085;
+}
+
+.address-icon-button svg {
+  width: 18px;
+  height: 18px;
+}
+
+.address-edit-button:hover,
+.address-icon-button:hover {
+  border-color: #cdd1d8;
+  background: #f8f9fa;
+}
+
+.address-icon-button:hover {
+  color: #9b2c2c;
+}
+
+.address-location,
+.address-phone {
+  margin: 10px 0 0;
+  color: #667085;
+  font-size: 13px;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+
+.address-phone {
+  width: fit-content;
+  margin-top: 3px;
+  font-size: 12px;
+}
+
+.addresses-empty-state {
+  padding: 28px 20px;
+  border: 1px dashed #d9dce2;
+  border-radius: 8px;
+  background: #fafbfc;
+  text-align: center;
+}
+
+.addresses-empty-state strong {
+  color: #343a43;
+  font-size: 15px;
+}
+
+.addresses-empty-state p {
+  margin: 7px auto 0;
+  color: #667085;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.address-form,
+.address-delete-confirmation {
+  margin-top: 18px;
+  padding: 20px;
+  border: 1px solid #e5e6ea;
+  border-radius: 8px;
+  background: #fafbfc;
+}
+
+.address-form[hidden],
+.address-delete-confirmation[hidden] {
+  display: none !important;
+}
+
+.address-form-heading h2,
+.address-delete-confirmation h2 {
+  margin: 0;
+  color: #252a31;
+  font-size: 17px;
+  line-height: 1.5;
+}
+
+.address-form-heading p,
+.address-delete-confirmation p {
+  margin: 5px 0 16px;
+  color: #667085;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.address-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.address-field {
+  min-width: 0;
+  display: grid;
+  gap: 7px;
+  color: #424a55;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.address-field input {
+  width: 100%;
+  min-height: 43px;
+  padding: 9px 11px;
+  border: 1px solid #d9dce2;
+  border-radius: 6px;
+  background: #fff;
+  color: #252a31;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 400;
+}
+
+.address-field input:focus {
+  outline: 2px solid rgba(37, 42, 49, 0.14);
+  outline-offset: 1px;
+  border-color: #818995;
+}
+
+.address-field-wide {
+  grid-column: 1 / -1;
+}
+
+.address-default-option {
+  margin-top: 15px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #475467;
+  font-size: 12px;
+  line-height: 1.7;
+  cursor: pointer;
+}
+
+.address-default-option input {
+  width: 16px;
+  height: 16px;
+  margin: 0;
+  accent-color: #252a31;
+}
+
+.address-form-actions,
+.address-delete-actions {
+  margin-top: 18px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.address-form-actions .btn,
+.address-delete-actions .btn,
+.address-delete-button {
+  min-height: 40px;
+  padding-inline: 16px;
+  font-size: 12px;
+}
+
+.address-delete-button {
+  border: 1px solid #9b2c2c;
+  border-radius: 6px;
+  background: #9b2c2c;
+  color: #fff;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.address-delete-button:hover {
+  background: #812424;
+}
+
+.account-guest-actions {
+  margin-top: 16px;
+  gap: 9px;
+}
+
+.addresses-local-note {
+  margin: 17px 0 0;
+  color: #667085;
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+.addresses-page button:focus-visible,
+.addresses-page a:focus-visible,
+.addresses-page input:focus-visible {
+  outline: 2px solid #414955;
+  outline-offset: 2px;
+}
+
+@media (max-width: 760px) {
+  .addresses-title-row {
+    margin-bottom: 16px;
+  }
+
+  .address-card {
+    padding: 16px;
+  }
+
+  .address-form,
+  .address-delete-confirmation {
+    padding: 16px;
+  }
+}
+
+@media (max-width: 520px) {
+  .addresses-title-row {
+    align-items: stretch;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .addresses-add-button {
+    width: 100%;
+  }
+
+  .address-card-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .address-card-actions {
+    align-self: flex-start;
+  }
+
+  .address-form-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .address-field-wide {
+    grid-column: auto;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .address-card,
+  .address-edit-button,
+  .address-icon-button {
+    transition: none;
+  }
+}

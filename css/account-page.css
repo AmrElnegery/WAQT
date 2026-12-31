@@ -1,0 +1,457 @@
+/* Shared account chrome (sidebar, navigation, detail rows, profile and delete forms).
+   Linked by account, addresses, orders and reviews; page-specific tweaks live in
+   orders-page.css and reviews-page.css. */
+.account-page {
+  padding: 32px 0 58px;
+  direction: rtl;
+}
+
+.account-page:not(.addresses-page) {
+  padding: 40px 0;
+}
+
+.account-shell {
+  display: grid;
+  grid-template-columns: minmax(230px, 1fr) minmax(0, 3fr);
+  align-items: start;
+  gap: 26px;
+}
+
+.account-sidebar,
+.account-details-card {
+  min-width: 0;
+  border: 1px solid #e5e6ea;
+  border-radius: 9px;
+  background: #fff;
+  box-shadow: 0 4px 14px rgba(16, 24, 40, 0.07);
+}
+
+.account-sidebar {
+  padding: 12px;
+}
+
+.account-main-column {
+  min-width: 0;
+}
+
+.account-sidebar-profile {
+  min-height: 74px;
+  padding: 8px 6px 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  border-bottom: 1px solid #e5e6ea;
+}
+
+.account-sidebar-identity {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.account-sidebar-identity strong {
+  overflow-wrap: anywhere;
+  color: #252a31;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.account-sidebar-identity span {
+  overflow-wrap: anywhere;
+  color: #667085;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.account-logout-button {
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  flex: 0 0 40px;
+  display: grid;
+  place-items: center;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: #475467;
+  line-height: 0;
+  cursor: pointer;
+}
+
+.account-logout-button svg {
+  display: block;
+  width: 40px;
+  height: 40px;
+}
+
+.account-logout-button:focus-visible {
+  outline: 2px solid #475467;
+  outline-offset: 3px;
+}
+
+.account-navigation {
+  display: grid;
+  gap: 4px;
+  padding-top: 10px;
+}
+
+.account-navigation-link {
+  width: 100%;
+  min-height: 44px;
+  padding: 9px 11px;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: #667085;
+  font: inherit;
+  font-size: 13px;
+  text-align: right;
+  text-decoration: none;
+}
+
+.account-navigation-link svg {
+  width: 20px;
+  height: 20px;
+  flex: 0 0 20px;
+}
+
+.account-navigation-link.is-active {
+  background: #f2f4f7;
+  color: #252a31;
+  font-weight: 700;
+}
+
+.account-navigation-link:disabled {
+  opacity: 0.62;
+  cursor: not-allowed;
+}
+
+.account-sidebar-note,
+.account-local-note,
+.account-inline-note {
+  color: #667085;
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+.account-sidebar-note {
+  margin: 12px 6px 3px;
+}
+
+.account-page-title {
+  margin: 0 0 14px;
+  color: #252a31;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.account-details-card {
+  padding: clamp(20px, 3vw, 32px);
+}
+
+.account-page:not(.addresses-page) .account-details-card {
+  padding: 0;
+}
+
+.account-details-list {
+  margin: 0;
+}
+
+.account-detail-row {
+  min-height: 76px;
+  padding: 14px 24px;
+  display: block;
+  border-bottom: 1px solid #eaecf0;
+}
+
+.account-detail-row dt {
+  margin-bottom: 5px;
+  color: #667085;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.account-detail-row dd {
+  min-width: 0;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  color: #252a31;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.65;
+}
+
+.account-detail-row dd > span,
+.account-detail-row dd > bdi {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.account-edit-button {
+  width: 40px;
+  height: 40px;
+  padding: 9px;
+  flex: 0 0 40px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #d0d5dd;
+  border-radius: 50%;
+  background: #fff;
+  color: #475467;
+  cursor: pointer;
+  transition: background 160ms ease, border-color 160ms ease;
+}
+
+.account-edit-button svg {
+  width: 20px;
+  height: 20px;
+}
+
+.account-edit-button:hover:not(:disabled) {
+  border-color: #98a2b3;
+  background: #f9fafb;
+}
+
+.account-edit-button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.account-profile-form {
+  margin: 0;
+  padding: 18px 24px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 8px;
+  border: 0;
+  border-top: 1px solid #e5e6ea;
+  background: #fafafa;
+}
+
+.account-profile-form[hidden],
+.account-delete-confirmation[hidden] {
+  display: none;
+}
+
+.account-profile-form > label {
+  margin-top: 4px;
+  color: #475467;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.account-profile-form > input {
+  width: 100%;
+  min-width: 0;
+  min-height: 42px;
+  padding: 8px 11px;
+  border: 1px solid #d0d5dd;
+  border-radius: 5px;
+  background: #fff;
+  color: #252a31;
+  font: inherit;
+  font-size: 13px;
+}
+
+.account-profile-form > input:focus-visible {
+  outline: 2px solid #475467;
+  outline-offset: 2px;
+}
+
+.account-profile-form-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.account-profile-form-controls .btn {
+  min-height: 42px;
+  padding: 9px 16px;
+  font-size: 12px;
+}
+
+.account-profile-form .account-inline-note {
+  margin: 0;
+}
+
+.account-inline-note {
+  margin: 8px 0 0;
+}
+
+.account-delete-area {
+  padding-top: 18px;
+}
+
+.account-delete-button {
+  min-height: 40px;
+  padding: 8px 16px;
+  border: 1px solid #b42318;
+  border-radius: 6px;
+  background: #fff;
+  color: #b42318;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+#account-delete-open {
+  min-height: 0;
+  margin: 0;
+  width: fit-content;
+  padding: 8px 14px;
+  border: 1px solid rgb(217, 45, 32);
+  border-radius: 9999px;
+  background-color: rgb(217, 45, 32);
+  background-image: none;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: inherit;
+  white-space: nowrap;
+  box-shadow: 0 1px 2px rgba(16, 24, 40, 0.05);
+  position: relative;
+  -webkit-appearance: button;
+  appearance: button;
+  transition: 0.2s ease-in-out;
+  cursor: pointer;
+}
+
+.account-delete-button-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+#account-delete-open:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.account-delete-button:hover:not(:disabled) {
+  background: #fef3f2;
+}
+
+#account-delete-open:hover:not(:disabled) {
+  background-color: rgb(217, 45, 32);
+}
+
+.account-delete-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.account-local-note {
+  margin: 7px 0 0;
+}
+
+.account-delete-confirmation {
+  margin-top: 16px;
+  padding: 18px;
+  border: 1px solid #f3c7c2;
+  border-radius: 7px;
+  background: #fef3f2;
+}
+
+.account-delete-confirmation h2 {
+  margin: 0 0 7px;
+  color: #912018;
+  font-size: 16px;
+}
+
+.account-delete-confirmation p {
+  margin: 0;
+  color: #5f2521;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.account-delete-actions {
+  margin-top: 14px;
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.account-delete-actions .account-delete-button,
+.account-delete-actions .btn {
+  min-height: 38px;
+  font-size: 12px;
+}
+
+.account-guest-actions {
+  margin-top: 20px;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.account-guest-actions .btn {
+  min-height: 40px;
+  font-size: 12px;
+}
+
+@media (max-width: 767px) {
+  .account-page {
+    padding: 22px 0 42px;
+  }
+
+  .account-page .account-shell {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .account-page .account-sidebar {
+    padding: 10px;
+  }
+
+  .account-page .account-navigation {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .account-detail-row {
+    padding-inline: 18px;
+  }
+
+  .account-profile-form {
+    padding: 16px 18px;
+  }
+}
+
+@media (max-width: 420px) {
+  .account-page-title {
+    font-size: 21px;
+  }
+
+  .account-detail-row dd {
+    gap: 10px;
+  }
+
+  .account-profile-form-controls {
+    align-items: stretch;
+  }
+
+  .account-profile-form-controls .btn {
+    flex: 1 1 auto;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .account-logout-button,
+  .account-navigation-link,
+  .account-edit-button,
+  .account-delete-button,
+  #account-delete-open {
+    transition: none;
+  }
+}

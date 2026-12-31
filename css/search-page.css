@@ -1,0 +1,291 @@
+/* Search results page: styles scoped to this route only. */
+body[data-page="search"] #app.container {
+  width: 100%;
+  max-width: none;
+  padding: 0 0 50px;
+}
+
+body[data-page="search"] .waqt-search-title-band {
+  width: 100%;
+  margin: 0;
+  padding: 32px 16px;
+  background: #f2f4f7;
+  color: #1d2939;
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 2rem;
+  text-align: center;
+}
+
+body[data-page="search"] .waqt-search-content {
+  width: min(1280px, 100%);
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+body[data-page="search"] .waqt-search-query {
+  margin: 20px 0 0;
+  color: #667085;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+body[data-page="search"] .waqt-search-tools {
+  margin: 0;
+  padding: 24px 0 0;
+  border: 0;
+}
+
+body[data-page="search"] .waqt-search-tools .filter-button {
+  min-width: 88px;
+  min-height: 40px;
+  border-radius: 4px;
+  background: #111;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+body[data-page="search"] .waqt-search-tools .filter-button:hover,
+body[data-page="search"] .waqt-search-tools .filter-button[aria-expanded="true"] {
+  border-color: #28282d;
+  background: #28282d;
+}
+
+body[data-page="search"] .waqt-search-tools .select {
+  min-width: 180px;
+  min-height: 40px;
+  border-radius: 4px;
+  background: #fafbfc;
+  color: #252a31;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+body[data-page="search"] .filter-scrim {
+  position: fixed;
+  z-index: 2999;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+}
+
+body[data-page="search"] .filter-scrim[hidden] {
+  display: none;
+}
+
+body[data-page="search"] .filter-panel {
+  position: fixed;
+  z-index: 3000;
+  top: 0;
+  right: 0;
+  width: min(90vw, 340px);
+  height: 100vh;
+  height: 100dvh;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  overflow-y: auto;
+  border: 0;
+  border-radius: 0;
+  background: #fff;
+  box-shadow: 2px 0 4px rgba(0, 0, 0, 0.2);
+  opacity: 0;
+  transform: translateX(120%);
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+body[data-page="search"] .filter-panel[hidden] {
+  display: none !important;
+}
+
+body[data-page="search"] .filter-panel.open:not([hidden]) {
+  display: flex !important;
+  opacity: 1;
+  transform: translateX(0);
+}
+
+body[data-page="search"] #filter-close {
+  --close-control-size: 35px;
+  --close-icon-size: 14px;
+}
+
+body[data-page="search"] .filter-head {
+  min-height: 68px;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #eee;
+  color: #252a31;
+  font-size: 16px;
+}
+
+body[data-page="search"] .filter-accordion {
+  width: 100%;
+  padding: 15px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border: 0;
+  background: #fff;
+  color: #252a31;
+  font-size: 14px;
+  font-weight: 500;
+  text-align: right;
+}
+
+body[data-page="search"] .filter-accordion:focus-visible {
+  outline: 2px solid #111;
+  outline-offset: 2px;
+}
+
+body[data-page="search"] .filter-choices {
+  padding: 0 20px 16px;
+  display: grid;
+  gap: 12px;
+  border-bottom: 1px solid #eee;
+  color: #252a31;
+  font-size: 13px;
+}
+
+body[data-page="search"] .filter-choices label {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+body[data-page="search"] .filter-choices input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: #111;
+}
+
+body[data-page="search"] .price-fields label {
+  display: grid;
+  gap: 8px;
+}
+
+body[data-page="search"] .price-fields input {
+  width: 100%;
+  min-height: 42px;
+  padding: 8px 10px;
+  border: 1px solid #d0d5dd;
+  border-radius: 4px;
+  background: #fff;
+  color: #252a31;
+  font: inherit;
+}
+
+body[data-page="search"] .filter-summary {
+  height: 180px;
+  min-height: 180px;
+  margin-top: auto;
+  padding: 20px;
+  display: flex;
+  flex: 0 0 180px;
+  flex-direction: column;
+  box-shadow: 0 -2px 4px rgba(0, 0, 0, 0.1);
+}
+
+body[data-page="search"] .filter-summary-title {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  color: #252a31;
+  font-size: 14px;
+}
+
+body[data-page="search"] .filter-summary-title p,
+body[data-page="search"] .filter-summary-title span {
+  margin: 0;
+  color: #667085;
+  font-size: 13px;
+}
+
+body[data-page="search"] .filter-actions {
+  width: 100%;
+  margin-top: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+body[data-page="search"] .filter-actions .btn,
+body[data-page="search"] .filter-actions > button:last-child {
+  min-height: 40px;
+  border-radius: 4px;
+}
+
+body[data-page="search"] .filter-actions > button:last-child {
+  padding: 8px 16px;
+  border: 1px solid #e5e5e5;
+  background: #fafbfc;
+  color: #5f738c;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+body[data-page="search"] .filter-actions > button:disabled {
+  cursor: default;
+  opacity: 0.55;
+}
+
+body[data-page="search"] #shop-grid {
+  width: 100%;
+}
+
+body[data-page="search"] #shop-grid .product-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  justify-content: center;
+  gap: 16px;
+  padding: 40px 0;
+}
+
+body[data-page="search"] #shop-grid .search-empty {
+  padding: 48px 20px;
+  color: #667085;
+  text-align: center;
+}
+
+@media (min-width: 768px) {
+  body[data-page="search"] .filter-summary {
+    height: 130px;
+    min-height: 130px;
+    flex-basis: 130px;
+  }
+
+  body[data-page="search"] .filter-actions {
+    flex-direction: row-reverse;
+  }
+
+  body[data-page="search"] .filter-actions .btn {
+    flex: 1 1 auto;
+  }
+
+  body[data-page="search"] #shop-grid .product-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    padding-bottom: 50px;
+  }
+}
+
+@media (max-width: 767px) {
+  body[data-page="search"] .waqt-search-tools {
+    gap: 10px;
+  }
+
+  body[data-page="search"] .waqt-search-tools .select {
+    min-width: min(180px, 48vw);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body[data-page="search"] .filter-panel,
+  body[data-page="search"] #shop-grid .product-card,
+  body[data-page="search"] #shop-grid .product-card img {
+    animation: none !important;
+    transition: none !important;
+  }
+}

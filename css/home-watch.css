@@ -1,0 +1,840 @@
+/* Replaced with uploaded Test Page - 3D Design component CSS; selectors scoped to the component. */
+.waqt-3d-watch-section{
+  width: 100%;
+  min-height: 650px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+  background: transparent;
+  perspective: 1500px;
+  font-family: "Cairo", sans-serif;
+}
+.waqt-3d-watch-section::before{
+  content: "";
+  position: absolute;
+
+  width: 600px;
+  height: 600px;
+
+  border-radius: 50%;
+
+  background:
+    radial-gradient(
+      circle,
+      rgba(0,0,0,.075) 0%,
+      rgba(0,0,0,.035) 30%,
+      rgba(0,0,0,.012) 48%,
+      transparent 72%
+    );
+
+  pointer-events: none;
+}
+.waqt-3d-watch-section .waqt-watch-scene{
+  width: 390px;
+  height: 500px;
+
+  position: relative;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  transform-style: preserve-3d;
+}
+.waqt-3d-watch-section .waqt-watch{
+
+  width: 300px;
+  height: 300px;
+
+  position: relative;
+
+  transform-style: preserve-3d;
+
+  transform:
+    rotateX(12deg)
+    rotateY(-18deg)
+    rotateZ(-4deg);
+
+  transition:
+    transform .08s linear;
+
+  will-change: transform;
+}
+.waqt-3d-watch-section .waqt-watch::before,
+.waqt-3d-watch-section .waqt-watch::after{
+
+  content: "";
+
+  position: absolute;
+
+  left: 50%;
+
+  width: 116px;
+
+  background:
+
+    repeating-linear-gradient(
+      90deg,
+      rgba(255,255,255,.12) 0px,
+      rgba(255,255,255,.12) 1px,
+      rgba(0,0,0,.035) 2px,
+      transparent 4px
+    ),
+
+    linear-gradient(
+      90deg,
+
+      #464646 0%,
+      #9c9c9c 8%,
+      #e8e8e8 18%,
+      #a2a2a2 30%,
+      #f7f7f7 42%,
+      #888 54%,
+      #d8d8d8 68%,
+      #777 82%,
+      #eeeeee 92%,
+      #555 100%
+    );
+
+  box-shadow:
+
+    inset 2px 0 5px rgba(255,255,255,.5),
+
+    inset -3px 0 6px rgba(0,0,0,.35),
+
+    0 12px 18px rgba(0,0,0,.25);
+
+  z-index: -8;
+
+  transform:
+    translateX(-50%);
+}
+.waqt-3d-watch-section .waqt-watch::before{
+
+  top: -158px;
+
+  height: 184px;
+
+  border-radius:
+    18px
+    18px
+    7px
+    7px;
+
+  transform:
+    translateX(-50%)
+    translateZ(-25px)
+    rotateX(5deg);
+
+}
+.waqt-3d-watch-section .waqt-watch::after{
+
+  bottom: -158px;
+
+  height: 184px;
+
+  border-radius:
+    7px
+    7px
+    18px
+    18px;
+
+  transform:
+    translateX(-50%)
+    translateZ(-25px)
+    rotateX(-5deg);
+
+}
+.waqt-3d-watch-section .waqt-bracelet{
+
+  position: absolute;
+
+  left: 50%;
+
+  width: 116px;
+
+  transform:
+    translateX(-50%)
+    translateZ(-32px);
+
+  z-index: -7;
+
+  pointer-events: none;
+}
+.waqt-3d-watch-section .waqt-bracelet-top{
+  top: -157px;
+}
+.waqt-3d-watch-section .waqt-bracelet-bottom{
+  bottom: -157px;
+}
+.waqt-3d-watch-section .waqt-link{
+
+  width: 100%;
+  height: 24px;
+
+  position: relative;
+
+  margin-bottom: 2px;
+
+  border-radius: 4px;
+
+  background:
+
+    linear-gradient(
+      90deg,
+      #555,
+      #d5d5d5 13%,
+      #ffffff 28%,
+      #999 48%,
+      #eeeeee 67%,
+      #777 84%,
+      #d8d8d8
+    );
+
+  box-shadow:
+
+    inset 0 1px 2px rgba(255,255,255,.7),
+
+    inset 0 -2px 3px rgba(0,0,0,.25),
+
+    0 1px 2px rgba(0,0,0,.22);
+
+}
+.waqt-3d-watch-section .waqt-link::after{
+
+  content: "";
+
+  position: absolute;
+
+  left: 50%;
+  top: 3px;
+
+  width: 2px;
+  height: calc(100% - 6px);
+
+  transform:
+    translateX(-50%);
+
+  background:
+    linear-gradient(
+      to bottom,
+      rgba(0,0,0,.30),
+      rgba(255,255,255,.55),
+      rgba(0,0,0,.28)
+    );
+
+}
+.waqt-3d-watch-section .waqt-watch-case{
+
+  width: 300px;
+  height: 300px;
+
+  position: absolute;
+
+  inset: 0;
+
+  border-radius: 50%;
+
+  background:
+
+    linear-gradient(
+      125deg,
+
+      #ffffff 0%,
+      #bcbcbc 11%,
+      #f8f8f8 22%,
+      #7c7c7c 38%,
+      #dcdcdc 52%,
+      #858585 67%,
+      #fafafa 82%,
+      #6c6c6c 100%
+    );
+
+  box-shadow:
+
+    0 38px 65px rgba(0,0,0,.27),
+
+    inset 0 3px 5px rgba(255,255,255,.95),
+
+    inset 0 -9px 17px rgba(0,0,0,.38),
+
+    inset 4px 0 7px rgba(255,255,255,.35);
+
+  transform-style: preserve-3d;
+}
+.waqt-3d-watch-section .waqt-watch-case::before{
+
+  content: "";
+
+  position: absolute;
+
+  inset: 7px;
+
+  border-radius: 50%;
+
+  background:
+
+    linear-gradient(
+      145deg,
+      #111,
+      #4b4b4b 35%,
+      #080808 68%,
+      #292929
+    );
+
+  transform:
+    translateZ(-18px);
+
+  box-shadow:
+
+    inset 0 2px 4px rgba(255,255,255,.3),
+
+    0 14px 22px rgba(0,0,0,.4);
+}
+.waqt-3d-watch-section .waqt-watch-bezel{
+
+  position: absolute;
+
+  inset: 15px;
+
+  border-radius: 50%;
+
+  background:
+
+    conic-gradient(
+      from 0deg,
+
+      #050505,
+      #353535,
+      #0b0b0b,
+      #696969,
+      #151515,
+      #3d3d3d,
+      #080808,
+      #505050,
+      #050505
+    );
+
+  box-shadow:
+
+    inset 0 2px 5px rgba(255,255,255,.28),
+
+    inset 0 -5px 10px rgba(0,0,0,.85),
+
+    0 2px 4px rgba(0,0,0,.35);
+
+  transform:
+    translateZ(16px);
+}
+.waqt-3d-watch-section .waqt-watch-bezel::after{
+
+  content: "";
+
+  position: absolute;
+
+  inset: 7px;
+
+  border-radius: 50%;
+
+  border:
+
+    1px solid
+    rgba(255,255,255,.18);
+
+  box-shadow:
+
+    inset 0 0 5px rgba(0,0,0,.75);
+}
+.waqt-3d-watch-section .waqt-watch-dial{
+
+  position: absolute;
+
+  inset: 29px;
+
+  border-radius: 50%;
+
+  background:
+
+    radial-gradient(
+      circle at 36% 27%,
+
+      #414141 0%,
+      #202020 32%,
+      #111 62%,
+      #030303 100%
+    );
+
+  transform:
+    translateZ(25px);
+
+  box-shadow:
+
+    inset 0 0 18px rgba(0,0,0,.95),
+
+    inset 0 2px 4px rgba(255,255,255,.10),
+
+    0 0 4px rgba(0,0,0,.6);
+}
+.waqt-3d-watch-section .waqt-watch-dial::before{
+
+  content: "";
+
+  position: absolute;
+
+  inset: 0;
+
+  border-radius: 50%;
+
+  background:
+
+    repeating-radial-gradient(
+      circle,
+      rgba(255,255,255,.018) 0px,
+      rgba(255,255,255,.018) 1px,
+      transparent 2px,
+      transparent 4px
+    );
+
+  opacity: .6;
+
+  pointer-events: none;
+}
+.waqt-3d-watch-section .waqt-marker{
+
+  position: absolute;
+
+  left: 50%;
+  top: 50%;
+
+  width: 4px;
+  height: 13px;
+
+  border-radius: 4px;
+
+  background:
+
+    linear-gradient(
+      90deg,
+      #aaa,
+      #fff,
+      #aaa
+    );
+
+  transform-origin:
+    50% 100%;
+
+  box-shadow:
+
+    0 0 4px rgba(255,255,255,.35),
+
+    0 1px 2px rgba(0,0,0,.5);
+}
+.waqt-3d-watch-section .waqt-marker:nth-child(1){
+  transform: translate(-50%, -100%) rotate(0deg) translateY(-107px);
+}
+.waqt-3d-watch-section .waqt-marker:nth-child(2){
+  transform: translate(-50%, -100%) rotate(30deg) translateY(-107px);
+}
+.waqt-3d-watch-section .waqt-marker:nth-child(3){
+  transform: translate(-50%, -100%) rotate(60deg) translateY(-107px);
+}
+.waqt-3d-watch-section .waqt-marker:nth-child(4){
+  transform: translate(-50%, -100%) rotate(90deg) translateY(-107px);
+}
+.waqt-3d-watch-section .waqt-marker:nth-child(5){
+  transform: translate(-50%, -100%) rotate(120deg) translateY(-107px);
+}
+.waqt-3d-watch-section .waqt-marker:nth-child(6){
+  transform: translate(-50%, -100%) rotate(150deg) translateY(-107px);
+}
+.waqt-3d-watch-section .waqt-marker:nth-child(7){
+  transform: translate(-50%, -100%) rotate(180deg) translateY(-107px);
+}
+.waqt-3d-watch-section .waqt-marker:nth-child(8){
+  transform: translate(-50%, -100%) rotate(210deg) translateY(-107px);
+}
+.waqt-3d-watch-section .waqt-marker:nth-child(9){
+  transform: translate(-50%, -100%) rotate(240deg) translateY(-107px);
+}
+.waqt-3d-watch-section .waqt-marker:nth-child(10){
+  transform: translate(-50%, -100%) rotate(270deg) translateY(-107px);
+}
+.waqt-3d-watch-section .waqt-marker:nth-child(11){
+  transform: translate(-50%, -100%) rotate(300deg) translateY(-107px);
+}
+.waqt-3d-watch-section .waqt-marker:nth-child(12){
+  transform: translate(-50%, -100%) rotate(330deg) translateY(-107px);
+}
+.waqt-3d-watch-section .waqt-watch-logo{
+
+  position: absolute;
+
+  top: 62px;
+
+  width: 100%;
+
+  text-align: center;
+
+  color: #f4f4f4;
+
+  font-size: 16px;
+
+  font-weight: 700;
+
+  letter-spacing: 4px;
+
+  text-shadow:
+    0 1px 3px rgba(0,0,0,.8);
+}
+.waqt-3d-watch-section .waqt-watch-subtitle{
+
+  position: absolute;
+
+  top: 84px;
+
+  width: 100%;
+
+  text-align: center;
+
+  color:
+    rgba(255,255,255,.48);
+
+  font-size: 6px;
+
+  letter-spacing: 2px;
+}
+.waqt-3d-watch-section .waqt-hand{
+
+  position: absolute;
+
+  left: 50%;
+  top: 50%;
+
+  transform-origin:
+    50% 100%;
+
+  border-radius: 8px;
+
+  background:
+
+    linear-gradient(
+      90deg,
+      #aaa,
+      #ffffff 45%,
+      #bdbdbd
+    );
+
+  box-shadow:
+
+    0 0 3px rgba(255,255,255,.4),
+
+    0 2px 3px rgba(0,0,0,.5);
+
+  z-index: 8;
+
+  will-change: transform;
+}
+.waqt-3d-watch-section .waqt-hour{
+
+  width: 7px;
+  height: 70px;
+
+  transform:
+    translate(-50%, -100%)
+    rotate(35deg);
+}
+.waqt-3d-watch-section .waqt-minute{
+
+  width: 4px;
+  height: 92px;
+
+  transform:
+    translate(-50%, -100%)
+    rotate(125deg);
+}
+.waqt-3d-watch-section .waqt-second{
+
+  width: 2px;
+  height: 103px;
+
+  background:
+
+    linear-gradient(
+      to right,
+      #777,
+      #eeeeee,
+      #777
+    );
+
+  transform:
+    translate(-50%, -100%)
+    rotate(205deg);
+}
+.waqt-3d-watch-section .waqt-center-pin{
+
+  position: absolute;
+
+  left: 50%;
+  top: 50%;
+
+  width: 14px;
+  height: 14px;
+
+  transform:
+    translate(-50%, -50%);
+
+  border-radius: 50%;
+
+  background:
+
+    radial-gradient(
+      circle at 35% 30%,
+      #eee,
+      #777 35%,
+      #111 70%
+    );
+
+  border:
+    2px solid #ddd;
+
+  box-shadow:
+    0 1px 4px rgba(0,0,0,.8);
+
+  z-index: 15;
+}
+.waqt-3d-watch-section .waqt-crown{
+
+  position: absolute;
+
+  right: -20px;
+  top: 50%;
+
+  width: 31px;
+  height: 46px;
+
+  transform:
+    translateZ(3px)
+    translateY(-50%);
+
+  border-radius: 8px;
+
+  background:
+
+    repeating-linear-gradient(
+      90deg,
+
+      #626262 0px,
+      #bcbcbc 3px,
+      #666 6px
+    );
+
+  box-shadow:
+
+    5px 5px 11px rgba(0,0,0,.35),
+
+    inset 2px 0 4px rgba(255,255,255,.35),
+
+    inset -2px 0 4px rgba(0,0,0,.3);
+}
+.waqt-3d-watch-section .waqt-crown::before{
+
+  content: "";
+
+  position: absolute;
+
+  left: 2px;
+  right: 2px;
+
+  top: 6px;
+  bottom: 6px;
+
+  border-radius: 5px;
+
+  border:
+
+    1px solid
+    rgba(255,255,255,.22);
+}
+.waqt-3d-watch-section .waqt-crown::after{
+
+  content: "";
+
+  position: absolute;
+
+  top: 50%;
+  left: -5px;
+
+  width: 8px;
+  height: 24px;
+
+  transform:
+    translateY(-50%);
+
+  border-radius: 4px;
+
+  background:
+
+    linear-gradient(
+      90deg,
+      #444,
+      #888,
+      #444
+    );
+}
+.waqt-3d-watch-section .waqt-watch-glass{
+
+  position: absolute;
+
+  inset: 30px;
+
+  border-radius: 50%;
+
+  transform:
+    translateZ(34px);
+
+  background:
+
+    linear-gradient(
+      125deg,
+
+      rgba(255,255,255,.25) 0%,
+      rgba(255,255,255,.09) 18%,
+      rgba(255,255,255,.025) 35%,
+      transparent 48%
+    );
+
+  box-shadow:
+
+    inset 0 0 11px rgba(255,255,255,.16),
+
+    inset -4px -4px 10px rgba(0,0,0,.16);
+
+  pointer-events: none;
+
+  z-index: 20;
+}
+.waqt-3d-watch-section .waqt-watch-shadow{
+
+  position: absolute;
+
+  bottom: 22px;
+  left: 50%;
+
+  width: 240px;
+  height: 38px;
+
+  transform:
+    translateX(-50%)
+    rotateX(70deg);
+
+  border-radius: 50%;
+
+  background:
+    rgba(0,0,0,.20);
+
+  filter:
+    blur(16px);
+
+  transition:
+    transform .12s linear;
+}
+@media (max-width: 600px){.waqt-3d-watch-section{
+    min-height: 520px;
+  }
+.waqt-3d-watch-section .waqt-watch-scene{
+    transform: scale(.78);
+  }}
+@media (max-width: 420px){.waqt-3d-watch-section .waqt-watch-scene{
+    transform: scale(.65);
+  }}
+@media (max-width: 380px){.waqt-3d-watch-section .waqt-watch-scene{
+    transform: scale(.55);
+  }}
+@media (prefers-reduced-motion: reduce){.waqt-3d-watch-section *{ transition: none !important; animation: none !important; }}
+
+/* Homepage hero: copy first in RTL order, beside the animated watch on wider screens. */
+.home-watch-hero {
+  width: 100%;
+  max-width: none;
+  min-height: 600px;
+  margin: 0;
+  padding: 10px clamp(16px, 3vw, 44px);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(20px, 3vw, 40px);
+  box-sizing: border-box;
+  background: #fcfcfd;
+}
+
+.home-watch-copy {
+  width: 100%;
+  max-width: 700px;
+  min-width: 0;
+  margin: 0 auto;
+  padding: 22px;
+  box-sizing: border-box;
+  text-align: center;
+}
+
+.home-watch-copy h1 {
+  margin: 0 0 18px;
+  font-size: clamp(28px, 4vw, 46px);
+  line-height: 1.45;
+}
+
+.home-watch-copy p {
+  margin: 12px 0;
+  color: #474b54;
+  line-height: 2;
+}
+
+.home-watch-copy .eyebrow {
+  letter-spacing: 0.18em;
+}
+
+.home-watch-hero .waqt-3d-watch-section {
+  min-width: 0;
+  min-height: 650px;
+}
+
+@media (max-width: 900px) and (min-width: 761px) {
+  .home-watch-hero {
+    gap: 16px;
+    padding-inline: 20px;
+  }
+
+  .home-watch-hero .waqt-watch-scene {
+    transform: scale(0.82);
+  }
+}
+
+@media (max-width: 760px) {
+  .home-watch-hero {
+    min-height: 0;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+    padding: 0 10px;
+  }
+
+  .home-watch-copy {
+    grid-row: 1;
+    padding: 42px 12px 0;
+  }
+
+  .home-watch-copy h1 {
+    font-size: 21px;
+  }
+
+  .home-watch-copy p {
+    margin: 13px 0;
+    font-size: 12px;
+  }
+
+  .home-watch-hero .waqt-3d-watch-section {
+    grid-row: 2;
+    min-height: 500px;
+  }
+}

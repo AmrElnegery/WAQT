@@ -1,0 +1,20 @@
+/*
+ * Global stylesheet entry point. Preserve this import order:
+ * reset -> variables -> components -> responsive -> header -> footer.
+ * Each HTML page links its page-specific stylesheets after this file.
+ */
+
+/* Foundation: document reset, local Cairo faces, and WAQT design tokens. */
+@import url("./reset.css");
+@import url("./variables.css");
+
+/* Shared site primitives and product-route rules. */
+@import url("./components.css");
+
+/* Shared feature/component styles. Watch Request is excluded here and loaded
+   on demand by its explicit lifecycle API. */
+
+/* Cross-page responsive rules, followed by the existing closing overrides. */
+@import url("./responsive.css");
+@import url("./header.css");
+@import url("./footer.css");

@@ -1,0 +1,459 @@
+/* Page-specific styles for the card-payment checkout stage. */
+#waqt-checkout-card-payment {
+  --waqt-card-ink: #111315;
+  --waqt-card-line: #e5e6ea;
+  width: 100%;
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 24px 0 58px;
+  color: var(--waqt-card-ink);
+  direction: rtl;
+  font-family: "Cairo", Arial, sans-serif;
+}
+
+#waqt-checkout-card-payment *,
+#waqt-checkout-card-payment *::before,
+#waqt-checkout-card-payment *::after {
+  box-sizing: border-box;
+}
+
+#waqt-checkout-card-payment .waqt-card-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  min-height: 42px;
+  margin-bottom: 15px;
+}
+
+#waqt-checkout-card-payment .waqt-card-back-cart {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #5f6368;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+#waqt-checkout-card-payment .waqt-card-back-cart:hover,
+#waqt-checkout-card-payment .waqt-card-back-shipping:hover {
+  color: #111315;
+}
+
+#waqt-checkout-card-payment .waqt-card-page-title {
+  margin: 0 0 17px;
+  color: #1c1c1c;
+  font-size: clamp(23px, 3vw, 30px);
+  font-weight: 700;
+  line-height: 1.45;
+}
+
+#waqt-checkout-card-payment .waqt-card-local-notice {
+  margin: 0 0 18px;
+  padding: 9px 12px;
+  border: 1px solid #e8e5dc;
+  border-radius: 8px;
+  background: #fbfaf6;
+  color: #685f4b;
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+#waqt-checkout-card-payment .waqt-card-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 350px;
+  gap: 28px;
+  align-items: start;
+}
+
+#waqt-checkout-card-payment .waqt-card-main {
+  display: grid;
+  gap: 17px;
+  min-width: 0;
+}
+
+#waqt-checkout-card-payment .waqt-card-info-panel,
+#waqt-checkout-card-payment .waqt-card-payment-panel,
+#waqt-checkout-card-payment .waqt-card-desktop-summary {
+  min-width: 0;
+  border: 1px solid var(--waqt-card-line);
+  border-radius: 11px;
+  background: #fff;
+}
+
+#waqt-checkout-card-payment .waqt-card-info-panel {
+  padding: 17px 18px;
+}
+
+#waqt-checkout-card-payment .waqt-card-contact-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px 20px;
+}
+
+#waqt-checkout-card-payment .waqt-card-contact-item {
+  display: grid;
+  gap: 4px;
+  min-width: 0;
+}
+
+#waqt-checkout-card-payment .waqt-card-contact-item h2 {
+  margin: 0;
+  color: #727272;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+#waqt-checkout-card-payment .waqt-card-contact-item p,
+#waqt-checkout-card-payment .waqt-card-contact-item bdi {
+  margin: 0;
+  color: #252525;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+
+#waqt-checkout-card-payment .waqt-card-empty-data {
+  color: #888 !important;
+  font-size: 12px !important;
+  font-weight: 400 !important;
+}
+
+#waqt-checkout-card-payment .waqt-card-payment-panel {
+  overflow: hidden;
+}
+
+#waqt-checkout-card-payment .waqt-card-payment-panel h2 {
+  margin: 0;
+  padding: 15px 17px;
+  border-bottom: 1px solid var(--waqt-card-line);
+  color: #222;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+#waqt-checkout-card-payment .waqt-card-payment-placeholder {
+  display: grid;
+  min-height: 130px;
+  place-items: center;
+  padding: 18px;
+  background: #fff;
+  color: #71717a;
+  font-size: 12px;
+  line-height: 1.8;
+  text-align: center;
+}
+
+#waqt-checkout-card-payment .waqt-card-method-options {
+  display: grid;
+  gap: 9px;
+  margin: 0;
+  padding: 14px 17px;
+  border: 0;
+}
+
+#waqt-checkout-card-payment .waqt-card-method-option {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  padding: 10px 12px;
+  border: 1px solid var(--waqt-card-line);
+  border-radius: 8px;
+  background: #fff;
+  color: #252525;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+#waqt-checkout-card-payment .waqt-card-method-option.is-selected {
+  border-color: #111315;
+  background: #fafafa;
+}
+
+#waqt-checkout-card-payment .waqt-card-method-option input {
+  accent-color: #111315;
+}
+
+#waqt-checkout-card-payment .waqt-card-complete-button {
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 16px;
+  border: 1px solid #111315;
+  border-radius: 7px;
+  background: #111315;
+  color: #fff;
+  font: 700 13px "Cairo", Arial, sans-serif;
+  cursor: pointer;
+}
+
+#waqt-checkout-card-payment .waqt-card-complete-button:disabled {
+  opacity: .55;
+  cursor: not-allowed;
+}
+
+#waqt-checkout-card-payment .waqt-card-complete-status {
+  margin: -8px 0 0;
+  color: #71717a;
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+#waqt-checkout-card-payment .waqt-card-back-shipping {
+  display: inline-flex;
+  align-items: center;
+  justify-self: start;
+  gap: 8px;
+  min-height: 40px;
+  color: #555;
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+#waqt-checkout-card-payment .waqt-card-desktop-summary {
+  position: sticky;
+  top: 16px;
+  padding: 17px;
+  box-shadow: 0 8px 25px rgba(20, 20, 23, .04);
+}
+
+#waqt-checkout-card-payment .waqt-card-summary-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+#waqt-checkout-card-payment .waqt-card-summary-heading h2 {
+  margin: 0;
+  color: #333;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+#waqt-checkout-card-payment .waqt-card-summary-items {
+  display: grid;
+  gap: 10px;
+  max-height: 290px;
+  margin: 0 0 13px;
+  padding: 0 0 13px;
+  overflow-y: auto;
+  border-bottom: 1px solid var(--waqt-card-line);
+  list-style: none;
+}
+
+#waqt-checkout-card-payment .waqt-card-summary-item {
+  display: grid;
+  grid-template-columns: 48px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 9px;
+  min-width: 0;
+}
+
+#waqt-checkout-card-payment .waqt-card-summary-item img {
+  display: block;
+  width: 48px;
+  height: 52px;
+  border-radius: 7px;
+  background: #f5f5f5;
+  object-fit: contain;
+}
+
+#waqt-checkout-card-payment .waqt-card-summary-product {
+  display: grid;
+  gap: 3px;
+  min-width: 0;
+}
+
+#waqt-checkout-card-payment .waqt-card-summary-product strong {
+  overflow: hidden;
+  color: #242424;
+  font-size: 11px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+#waqt-checkout-card-payment .waqt-card-summary-product small {
+  color: #777;
+  font-size: 10px;
+}
+
+#waqt-checkout-card-payment .waqt-card-summary-item bdi {
+  color: #333;
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+#waqt-checkout-card-payment .waqt-card-summary-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 8px 0;
+  color: #666;
+  font-size: 12px;
+}
+
+#waqt-checkout-card-payment .waqt-card-summary-row strong {
+  color: #252525;
+  font-weight: 600;
+  text-align: left;
+}
+
+#waqt-checkout-card-payment .waqt-card-summary-total {
+  margin-top: 4px;
+  padding-top: 12px;
+  border-top: 1px solid var(--waqt-card-line);
+  color: #242424;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+#waqt-checkout-card-payment .waqt-card-summary-total strong {
+  font-size: 16px;
+}
+
+#waqt-checkout-card-payment .waqt-card-summary-empty {
+  color: #777;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+#waqt-checkout-card-payment .waqt-card-mobile-summary {
+  display: none;
+}
+
+#waqt-checkout-card-payment :focus-visible {
+  outline: 3px solid rgba(17, 19, 21, .24);
+  outline-offset: 2px;
+}
+
+@media (max-width: 900px) {
+  #waqt-checkout-card-payment {
+    padding-top: 18px;
+  }
+
+  #waqt-checkout-card-payment .waqt-card-layout {
+    grid-template-columns: minmax(0, 1fr) 305px;
+    gap: 17px;
+  }
+
+  #waqt-checkout-card-payment .waqt-card-info-panel,
+  #waqt-checkout-card-payment .waqt-card-desktop-summary {
+    padding: 15px;
+  }
+}
+
+@media (max-width: 760px) {
+  #waqt-checkout-card-payment {
+    padding: 0 0 38px;
+  }
+
+  #waqt-checkout-card-payment .waqt-card-topbar {
+    display: none;
+  }
+
+  #waqt-checkout-card-payment .waqt-card-page-title {
+    margin: 18px 0 12px;
+    font-size: 23px;
+  }
+
+  #waqt-checkout-card-payment .waqt-card-layout {
+    display: block;
+  }
+
+  #waqt-checkout-card-payment .waqt-card-desktop-summary {
+    display: none;
+  }
+
+  #waqt-checkout-card-payment .waqt-card-mobile-summary {
+    position: static;
+    display: block;
+    margin: 0 0 15px;
+    border-bottom: 1px solid #e5e6ea;
+    background: #f5f5f5;
+  }
+
+  #waqt-checkout-card-payment .waqt-card-mobile-summary-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    width: 100%;
+    min-height: 53px;
+    padding: 13px 16px;
+    background: transparent;
+    color: #353535;
+    font: 600 13px "Cairo", Arial, sans-serif;
+    text-align: right;
+    cursor: pointer;
+  }
+
+  #waqt-checkout-card-payment .waqt-card-mobile-summary-toggle strong {
+    margin-inline-start: auto;
+    color: #242424;
+    font-size: 14px;
+  }
+
+  #waqt-checkout-card-payment .waqt-card-mobile-summary-toggle span:last-child {
+    color: #666;
+    transition: transform .18s ease;
+  }
+
+  #waqt-checkout-card-payment .waqt-card-mobile-summary-toggle[aria-expanded="true"] span:last-child {
+    transform: rotate(180deg);
+  }
+
+  #waqt-checkout-card-payment .waqt-card-mobile-summary-content {
+    padding: 13px 16px 16px;
+    border-top: 1px solid #e5e6ea;
+    background: #fff;
+  }
+
+  #waqt-checkout-card-payment .waqt-card-mobile-summary-content[hidden] {
+    display: none;
+  }
+
+  #waqt-checkout-card-payment .waqt-card-summary-items {
+    max-height: none;
+    overflow: visible;
+  }
+
+  #waqt-checkout-card-payment .waqt-card-main {
+    gap: 13px;
+  }
+
+}
+
+@media (max-width: 480px) {
+  #waqt-checkout-card-payment .waqt-card-contact-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+
+  #waqt-checkout-card-payment .waqt-card-info-panel {
+    padding: 14px;
+  }
+
+  #waqt-checkout-card-payment .waqt-card-payment-panel h2 {
+    padding: 13px 14px;
+    font-size: 15px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #waqt-checkout-card-payment *,
+  #waqt-checkout-card-payment *::before,
+  #waqt-checkout-card-payment *::after {
+    scroll-behavior: auto !important;
+    transition-duration: .01ms !important;
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}

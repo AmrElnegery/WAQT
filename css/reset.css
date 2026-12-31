@@ -1,0 +1,14 @@
+/* Local, predictable Arabic-first document baseline. */
+*,*::before,*::after{box-sizing:border-box}
+html{min-height:100%;scroll-behavior:smooth;scroll-padding-top:100px}
+body{min-width:320px;min-height:100vh;margin:0;color:var(--ink);background:var(--paper);font-family:var(--arabic);font-size:16px;line-height:1.75;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+button,input,select,textarea{font:inherit}
+button,a{color:inherit}
+a{text-decoration:none}
+button{cursor:pointer}
+img,svg{max-width:100%}
+img{height:auto}
+[hidden]{display:none!important}
+::selection{background:var(--ink);color:#fff}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}

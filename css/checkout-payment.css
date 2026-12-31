@@ -1,0 +1,483 @@
+/* Uploaded payment-selection design; all controls remain explicitly local-only and no account details/payment action are exposed. */
+#waqt-payment-page{
+    --waqt-ink: #111;
+    --waqt-ink-2: #222;
+    --waqt-line: #e7e7e7;
+    --waqt-line-light: #d9d9d9;
+    --waqt-soft: #fafafa;
+    --waqt-soft-2: #f3f3f3;
+    --waqt-mut: #71717a;
+    --waqt-faint: #777;
+
+    font-family: "Cairo", Arial, sans-serif;
+    width: 100%;
+    max-width: 780px;
+    margin: 0 auto;
+    padding: 38px 18px 55px;
+    box-sizing: border-box;
+    color: var(--waqt-ink);
+}
+#waqt-payment-page .waqt-payment-header{
+    text-align: center;
+    margin-bottom: 30px;
+}
+#waqt-payment-page .waqt-payment-eyebrow{
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    color: var(--waqt-mut);
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+}
+#waqt-payment-page .waqt-payment-eyebrow::before,
+#waqt-payment-page .waqt-payment-eyebrow::after{
+    content: "";
+    width: 24px;
+    height: 1px;
+    background: var(--waqt-line-light);
+}
+#waqt-payment-page .waqt-payment-header h1{
+    margin: 0 0 8px;
+    font-size: clamp(27px, 5vw, 36px);
+    font-weight: 700;
+    letter-spacing: -.7px;
+}
+#waqt-payment-page .waqt-payment-header p{
+    margin: 0 auto;
+    color: #71717a;
+    font-size: 14px;
+    line-height: 1.9;
+}
+#waqt-payment-page .waqt-payment-card{
+    position: relative;
+    overflow: hidden;
+    background: #fff;
+    border: 1px solid var(--waqt-line);
+    border-radius: 22px;
+    box-shadow:
+        0 18px 50px rgba(0,0,0,.055),
+        0 3px 12px rgba(0,0,0,.025);
+}
+#waqt-payment-page .waqt-payment-card::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 10%;
+    right: 10%;
+    height: 1px;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        var(--waqt-line-light),
+        transparent
+    );
+}
+#waqt-payment-page .waqt-payment-option{
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    width: 100%;
+    padding: 20px 22px;
+    box-sizing: border-box;
+    border: 0;
+    border-bottom: 1px solid var(--waqt-line);
+    background: #fff;
+    cursor: pointer;
+    text-align: right;
+    font-family: inherit;
+    transition:
+        background .25s ease,
+        padding .25s ease;
+}
+#waqt-payment-page .waqt-payment-option:last-of-type{
+    border-bottom: 0;
+}
+#waqt-payment-page .waqt-payment-option:hover{
+    background: var(--waqt-soft);
+    padding-right: 26px;
+}
+#waqt-payment-page .waqt-payment-icon{
+    width: 52px;
+    height: 52px;
+    min-width: 52px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 15px;
+    background: var(--waqt-soft);
+    border: 1px solid var(--waqt-line);
+    overflow: hidden;
+    box-shadow:
+        inset 0 1px 0 rgba(255,255,255,.9);
+    transition:
+        transform .25s ease,
+        background .25s ease;
+}
+#waqt-payment-page .waqt-payment-option:hover .waqt-payment-icon{
+    transform: scale(1.05);
+    background: var(--waqt-soft);
+}
+#waqt-payment-page .waqt-payment-icon img{
+    display: block;
+    object-fit: contain;
+    object-position: center;
+    max-width: 100%;
+    max-height: 100%;
+}
+#waqt-payment-page .waqt-vodafone-logo{
+    width: 40px !important;
+    height: 40px !important;
+}
+#waqt-payment-page .waqt-instapay-logo{
+    width: 50px !important;
+    height: 50px !important;
+}
+#waqt-payment-page .waqt-cod-payment-icon svg{
+    width: 30px !important;
+    height: 30px !important;
+    display: block;
+    object-fit: contain;
+}
+#waqt-payment-page .waqt-payment-info{
+    flex: 1;
+}
+#waqt-payment-page .waqt-payment-title{
+    display: block;
+    color: #111;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1.5;
+}
+#waqt-payment-page .waqt-payment-subtitle{
+    display: block;
+    margin-top: 2px;
+    color: var(--waqt-mut);
+    font-size: 12px;
+    line-height: 1.6;
+}
+#waqt-payment-page .waqt-arrow{
+    width: 30px;
+    height: 30px;
+    min-width: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: transparent;
+    transition: transform .25s ease;
+}
+#waqt-payment-page .waqt-arrow-circle{
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: var(--waqt-soft-2);
+    color: var(--waqt-faint);
+    font-family: Arial, sans-serif;
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 1;
+    padding: 0;
+    box-sizing: border-box;
+    transform: rotate(180deg);
+}
+#waqt-payment-page .waqt-payment-option:hover .waqt-arrow{
+    transform: translateX(-4px);
+}
+#waqt-payment-page .waqt-payment-option:hover .waqt-arrow-circle{
+    background: var(--waqt-line);
+}
+#waqt-payment-page .waqt-details{
+    display: none;
+    padding: 16px 22px 24px;
+    background: var(--waqt-soft);
+    border-bottom: 1px solid var(--waqt-line);
+    box-sizing: border-box;
+}
+#waqt-payment-page .waqt-details.active{
+    display: block;
+    animation: waqt-payment-waqtFade .25s ease;
+}
+@keyframes waqt-payment-waqtFade{from{
+        opacity: 0;
+        transform: translateY(-7px);
+    }
+to{
+        opacity: 1;
+        transform: translateY(0);
+    }}
+#waqt-payment-page .waqt-account-box{
+    background: #fff;
+    border: 1px solid var(--waqt-line);
+    border-radius: 15px;
+    padding: 16px 18px;
+    box-sizing: border-box;
+}
+#waqt-payment-page .waqt-account-row{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 11px 0;
+    border-bottom: 1px solid var(--waqt-line);
+}
+#waqt-payment-page .waqt-account-row:last-child{
+    border-bottom: 0;
+}
+#waqt-payment-page .waqt-account-label{
+    color: var(--waqt-mut);
+    font-size: 12px;
+}
+#waqt-payment-page .waqt-account-value{
+    color: #111;
+    font-size: 14px;
+    font-weight: 700;
+    direction: ltr;
+}
+#waqt-payment-page .waqt-copy{
+    border: 1px solid var(--waqt-line);
+    background: #fff;
+    color: var(--waqt-ink-2);
+    border-radius: 8px;
+    padding: 6px 10px;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 11px;
+    transition: .2s;
+}
+#waqt-payment-page .waqt-copy:hover{
+    background: #111;
+    color: #fff;
+    border-color: #111;
+}
+#waqt-payment-page .waqt-note{
+    display: flex;
+    align-items: flex-start;
+    gap: 11px;
+    margin-top: 14px;
+    padding: 13px 15px;
+    box-sizing: border-box;
+    color: var(--waqt-ink);
+    background: var(--waqt-soft);
+    border: 1px solid var(--waqt-line);
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1.9;
+}
+#waqt-payment-page .waqt-note::before{
+    content: "!";
+    flex: 0 0 22px;
+    width: 22px;
+    height: 22px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 1px;
+    border-radius: 50%;
+    background: #111;
+    color: #fff;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1;
+}
+#waqt-payment-page .waqt-online-actions{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 14px;
+}
+#waqt-payment-page .waqt-online-btn{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 48px;
+    padding: 11px 16px;
+    box-sizing: border-box;
+    border-radius: 11px;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1.5;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+    transition: .2s ease;
+}
+#waqt-payment-page .waqt-online-confirm{
+    border: 1px solid #111;
+    background: #111;
+    color: #fff;
+    box-shadow: 0 7px 16px rgba(0,0,0,.09);
+}
+#waqt-payment-page .waqt-online-confirm:hover{
+    background: var(--waqt-ink);
+    transform: translateY(-1px);
+}
+#waqt-payment-page .waqt-online-whatsapp{
+    border: 1px solid var(--waqt-line);
+    background: #fff;
+    color: var(--waqt-ink);
+}
+#waqt-payment-page .waqt-online-whatsapp:hover{
+    background: var(--waqt-soft);
+    border-color: var(--waqt-line);
+}
+#waqt-payment-page .waqt-online-followup{
+    margin: 11px 2px 0;
+    color: #71717a;
+    font-size: 11px;
+    line-height: 1.9;
+    text-align: center;
+}
+#waqt-payment-page .waqt-cod-box{
+    display: none;
+    padding: 28px 22px 26px;
+    background: var(--waqt-soft);
+    text-align: center;
+    border-bottom: 1px solid var(--waqt-line);
+    box-sizing: border-box;
+}
+#waqt-payment-page .waqt-cod-box.active{
+    display: block;
+    animation: waqt-payment-waqtFade .25s ease;
+}
+#waqt-payment-page .waqt-cod-icon{
+    width: 58px;
+    height: 58px;
+    margin: 0 auto 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 17px;
+    background: var(--waqt-soft);
+    border: 1px solid var(--waqt-line);
+    overflow: hidden;
+}
+#waqt-payment-page .waqt-cod-icon svg{
+    width: 37px !important;
+    height: 37px !important;
+    display: block;
+    object-fit: contain;
+    isolation: isolate;
+}
+#waqt-payment-page .waqt-cod-box p{
+    margin: 0 auto 17px;
+    max-width: 440px;
+    color: #666;
+    font-size: 13px;
+    line-height: 1.9;
+}
+#waqt-payment-page .waqt-checkout-btn{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    max-width: 360px;
+    min-height: 50px;
+    box-sizing: border-box;
+    border: 0;
+    border-radius: 12px;
+    background: #111;
+    color: #fff;
+    text-decoration: none;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow:
+        0 8px 18px rgba(0,0,0,.12);
+    transition:
+        transform .2s ease,
+        background .2s ease,
+        box-shadow .2s ease;
+}
+#waqt-payment-page .waqt-checkout-btn:hover{
+    background: var(--waqt-ink);
+    transform: translateY(-2px);
+    box-shadow:
+        0 11px 23px rgba(0,0,0,.16);
+}
+#waqt-payment-page .waqt-back{
+    display: block;
+    text-align: center;
+    margin-top: 23px;
+    color: var(--waqt-mut);
+    font-size: 12px;
+    text-decoration: none;
+    transition: color .2s;
+}
+#waqt-payment-page .waqt-back:hover{
+    color: #111;
+}
+@media (max-width: 600px){#waqt-payment-page{
+        padding: 25px 11px 40px;
+    }
+#waqt-payment-page .waqt-payment-card{
+        border-radius: 18px;
+    }
+#waqt-payment-page .waqt-payment-option{
+        padding: 17px 14px;
+        gap: 12px;
+    }
+#waqt-payment-page .waqt-payment-option:hover{
+        padding-right: 17px;
+    }
+#waqt-payment-page .waqt-payment-icon{
+        width: 45px;
+        height: 45px;
+        min-width: 45px;
+        border-radius: 13px;
+    }
+#waqt-payment-page .waqt-vodafone-logo{
+        width: 32px !important;
+        height: 32px !important;
+    }
+#waqt-payment-page .waqt-instapay-logo{
+        width: 44px !important;
+        height: 44px !important;
+    }
+#waqt-payment-page .waqt-cod-payment-icon svg{
+        width: 27px !important;
+        height: 27px !important;
+    }
+#waqt-payment-page .waqt-payment-title{
+        font-size: 14px;
+    }
+#waqt-payment-page .waqt-payment-subtitle{
+        font-size: 11px;
+    }
+#waqt-payment-page .waqt-arrow{
+        width: 27px;
+        height: 27px;
+        min-width: 27px;
+    }
+#waqt-payment-page .waqt-arrow-circle{
+        width: 27px;
+        height: 27px;
+        font-size: 15px;
+    }
+#waqt-payment-page .waqt-details{
+        padding: 14px 14px 20px;
+    }
+#waqt-payment-page .waqt-account-row{
+        flex-wrap: wrap;
+    }
+#waqt-payment-page .waqt-cod-box{
+        padding: 24px 14px 22px;
+    }
+#waqt-payment-page .waqt-online-btn{
+        min-height: 46px;
+        font-size: 12px;
+    }
+#waqt-payment-page .waqt-online-followup{
+        font-size: 10.5px;
+    }}
+@media (prefers-reduced-motion: reduce){#waqt-payment-page *{ transition: none !important; }}

@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#171916" />
+    <title>تواصل معنا | وَقـت | WAQT</title>
+    <link rel="icon" href="../assets/branding/waqt-logo-original.webp" />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/contact-page.css" />
+  </head>
+  <body data-page="contact" data-product="">
+    <div id="site-header">
+      <div class="announcement">
+        اختَر وقتك بأسلوبك &nbsp; · &nbsp; شحن سريع واستبدال خلال ١٤ يومًا
+      </div>
+      <header class="site-header">
+        <div class="header-inner">
+          <a class="logo-wrap" href="../index.html" aria-label="WAQT"
+            ><img
+              class="logo"
+              src="../assets/branding/waqt-logo-original.webp"
+              alt="شعار وَقـت"
+            /><span class="logo-wordmark">WAQT<small>وَقـت</small></span></a
+          >
+          <nav class="main-nav" aria-label="القائمة الرئيسية">
+            <a href="../index.html">الرئيسية</a><a href="shop.html">المتجر</a
+            ><a href="about.html">من نحن</a
+            ><a href="contact.html">تواصل معنا</a>
+          </nav>
+          <div class="header-actions">
+            <a class="icon-btn" href="shop.html" aria-label="تصفح المنتجات"
+              ><img src="../assets/icons/search.svg" alt="" /></a
+            ><a class="icon-btn" href="shop.html" aria-label="سلة التسوق"
+              ><img src="../assets/icons/bag.svg" alt=""
+            /></a>
+          </div>
+        </div>
+      </header>
+    </div>
+    <main id="app" class="container">
+      <section class="contact-page" aria-labelledby="contact-page-title">
+        <div class="contact-title-bar">
+          <h1 id="contact-page-title">تواصل معنا</h1>
+        </div>
+        <div class="contact-content">
+          <div class="contact-layout">
+            <form id="contact-form" class="contact-form" novalidate>
+              <p class="contact-page-intro">
+                يمكنك إرسال أسئلتك واستفساراتك عن طريق ملء النموذج التالي، وسنعاود الاتصال بك في أقرب وقت ممكن.
+              </p>
+              <label class="contact-field" for="name">
+                <span>الاسم</span>
+                <input id="name" name="name" type="text" placeholder="أدخل الاسم" autocomplete="name" required>
+              </label>
+              <label class="contact-field" for="email">
+                <span>البريد الإلكتروني</span>
+                <input id="email" name="email" type="email" placeholder="أدخل البريد الإلكتروني" autocomplete="email" required>
+              </label>
+              <label class="contact-field" for="phone">
+                <span>رقم الهاتف</span>
+                <span class="contact-phone-entry">
+                  <span class="contact-phone-country">
+                    <button type="button" class="contact-phone-country-toggle" id="phone-country-toggle" aria-label="مصر +20" aria-haspopup="listbox" aria-expanded="false" aria-controls="phone-country-menu">
+                      <img class="contact-phone-country-flag" id="phone-country-flag" src="../assets/flags/eg.svg" alt="" width="24" height="16">
+                      <span class="contact-phone-country-arrow" aria-hidden="true"></span>
+                    </button>
+                    <div class="contact-phone-menu" id="phone-country-menu" role="listbox" aria-label="اختر الدولة" hidden>
+                      <button type="button" class="contact-phone-option" role="option" aria-selected="true" aria-label="مصر, EG, +20" data-country-code="EG" data-dial-code="+20" data-country-name="مصر" tabindex="-1"><img class="contact-phone-option-flag" src="../assets/flags/eg.svg" alt="" width="24" height="16"><span class="contact-phone-option-code">EG</span><span class="contact-phone-option-name">مصر</span><span class="contact-phone-option-dial">+20</span></button>
+                      <button type="button" class="contact-phone-option" role="option" aria-selected="false" aria-label="السعودية, SA, +966" data-country-code="SA" data-dial-code="+966" data-country-name="السعودية" tabindex="-1"><img class="contact-phone-option-flag" src="../assets/flags/sa.svg" alt="" width="24" height="16"><span class="contact-phone-option-code">SA</span><span class="contact-phone-option-name">السعودية</span><span class="contact-phone-option-dial">+966</span></button>
+                      <button type="button" class="contact-phone-option" role="option" aria-selected="false" aria-label="الإمارات العربية المتحدة, AE, +971" data-country-code="AE" data-dial-code="+971" data-country-name="الإمارات العربية المتحدة" tabindex="-1"><img class="contact-phone-option-flag" src="../assets/flags/ae.svg" alt="" width="24" height="16"><span class="contact-phone-option-code">AE</span><span class="contact-phone-option-name">الإمارات العربية المتحدة</span><span class="contact-phone-option-dial">+971</span></button>
+                      <button type="button" class="contact-phone-option" role="option" aria-selected="false" aria-label="الكويت, KW, +965" data-country-code="KW" data-dial-code="+965" data-country-name="الكويت" tabindex="-1"><img class="contact-phone-option-flag" src="../assets/flags/kw.svg" alt="" width="24" height="16"><span class="contact-phone-option-code">KW</span><span class="contact-phone-option-name">الكويت</span><span class="contact-phone-option-dial">+965</span></button>
+                      <div class="contact-phone-menu-divider" role="separator"></div>
+                      <button type="button" class="contact-phone-option" role="option" aria-selected="false" aria-label="دولي" data-country-code="ZZ" data-dial-code="" data-country-name="دولي" tabindex="-1"><img class="contact-phone-option-flag" src="../assets/flags/zz.svg" alt="" width="24" height="16"><span class="contact-phone-option-code">ZZ</span><span class="contact-phone-option-name">دولي</span><span class="contact-phone-option-dial"></span></button>
+                    </div>
+                    <select id="phone-country" class="contact-phone-native-select" name="phoneCountry" aria-hidden="true" tabindex="-1">
+                      <option value="EG" data-dial-code="+20" selected>مصر</option>
+                      <option value="SA" data-dial-code="+966">السعودية</option>
+                      <option value="AE" data-dial-code="+971">الإمارات العربية المتحدة</option>
+                      <option value="KW" data-dial-code="+965">الكويت</option>
+                      <option disabled aria-hidden="true">──────────</option>
+                      <option value="ZZ" data-dial-code="">دولي</option>
+                    </select>
+                  </span>
+                  <input id="phone" name="phone" type="tel" placeholder="أدخل رقم الهاتف" value="+20" data-dial-code="+20" autocomplete="tel" inputmode="tel" dir="ltr" pattern="\+?\d[\d\s()-]{7,}" required>
+                </span>
+              </label>
+              <label class="contact-field" for="subject-title">
+                <span>الموضوع</span>
+                <input id="subject-title" name="subjectTitle" type="text" placeholder="أدخل رسالتك أو طلبك" required>
+              </label>
+              <label class="contact-field" for="subject-body">
+                <span>نص الرسالة</span>
+                <textarea id="subject-body" name="subjectBody" placeholder="اكتب لنا رسالتك..." required></textarea>
+              </label>
+              <div class="contact-submit-wrap">
+                <button class="btn contact-submit" type="submit">إرسال</button>
+                <small>سيُفتح تطبيق البريد الإلكتروني لديك لإرسال الرسالة. لا يتم إرسال البيانات إلى خادم من هذه النسخة المحلية.</small>
+              </div>
+            </form>
+            <aside class="contact-aside" aria-label="معلومات التواصل">
+              <div class="contact-email-row">
+                <span class="contact-email-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+                    <path d="m4 7 8 6 8-6"></path>
+                  </svg>
+                </span>
+                <div>
+                  <p>البريد الإلكتروني</p>
+                  <a class="contact-email-link" href="mailto:waqt2u@gmail.com">waqt2u@gmail.com</a>
+                </div>
+              </div>
+              <hr>
+              <div class="contact-social-block">
+                <h2>تابعنا أو راسلنا عبر</h2>
+                <div class="social-links" aria-label="حسابات WAQT على التواصل الاجتماعي">
+                  <a href="https://www.instagram.com/waqt.2u" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                    <svg aria-hidden="true" fill="none" height="20" viewbox="0 0 20 20" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M10.0199 1.25H9.98007C5.15859 1.25 1.25 5.15859 1.25 9.98007V10.0199C1.25 14.8414 5.15859 18.75 9.98007 18.75H10.0199C14.8414 18.75 18.75 14.8414 18.75 10.0199V9.98007C18.75 5.15859 14.8414 1.25 10.0199 1.25Z" fill="#1D2939"></path><path d="M12.7071 4.81055H7.29211C5.79612 4.81055 4.5791 6.02757 4.5791 7.52356V12.4775C4.5791 13.9735 5.79612 15.1905 7.29211 15.1905H12.7071C14.2031 15.1905 15.4201 13.9735 15.4201 12.4775V7.52356C15.4201 6.02757 14.2031 4.81055 12.7071 4.81055ZM5.53617 7.52356C5.53617 6.55546 6.32401 5.76761 7.29211 5.76761H12.7071C13.6752 5.76761 14.463 6.55546 14.463 7.52356V12.4775C14.463 13.4456 13.6752 14.2334 12.7071 14.2334H7.29211C6.32401 14.2334 5.53617 13.4456 5.53617 12.4775V7.52356Z" fill="white"></path><path d="M9.99915 12.5237C11.3903 12.5237 12.5227 11.3919 12.5227 10.0001C12.5227 8.60836 11.3909 7.47656 9.99915 7.47656C8.60739 7.47656 7.47559 8.60836 7.47559 10.0001C7.47559 11.3919 8.60739 12.5237 9.99915 12.5237ZM9.99915 8.43424C10.863 8.43424 11.5656 9.13686 11.5656 10.0007C11.5656 10.8646 10.863 11.5672 9.99915 11.5672C9.13528 11.5672 8.43265 10.8646 8.43265 10.0007C8.43265 9.13686 9.13528 8.43424 9.99915 8.43424Z" fill="white"></path><path d="M12.7569 7.8843C13.1314 7.8843 13.4366 7.57958 13.4366 7.20435C13.4366 6.82913 13.132 6.52441 12.7569 6.52441C12.3818 6.52441 12.0771 6.82913 12.0771 7.20435C12.0771 7.57958 12.3818 7.8843 12.7569 7.8843Z" fill="white"></path></svg>
+                  </a>
+                  <a href="https://wa.me/201040288372" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+                    <svg aria-hidden="true" fill="none" height="20" viewbox="0 0 20 20" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M10.0199 1.25H9.98007C5.15859 1.25 1.25 5.15859 1.25 9.98007V10.0199C1.25 14.8414 5.15859 18.75 9.98007 18.75H10.0199C14.8414 18.75 18.75 14.8414 18.75 10.0199V9.98007C18.75 5.15859 14.8414 1.25 10.0199 1.25Z" fill="#1D2939"></path><path d="M11.705 12.5597C9.46535 12.5597 7.64319 10.7369 7.64258 8.49719C7.64319 7.92945 8.10548 7.46777 8.67199 7.46777C8.73024 7.46777 8.78786 7.47268 8.84304 7.48249C8.96444 7.50272 9.07971 7.5438 9.18578 7.60572C9.20111 7.61492 9.21153 7.62964 9.21398 7.6468L9.45064 9.1385C9.4537 9.15567 9.44819 9.17345 9.43654 9.18632C9.30595 9.33102 9.13918 9.43524 8.95341 9.48736L8.8639 9.5125L8.89761 9.59894C9.20294 10.3764 9.82464 10.9974 10.6027 11.304L10.6891 11.3383L10.7143 11.2488C10.7664 11.0631 10.8706 10.8963 11.0153 10.7657C11.0257 10.7559 11.0398 10.751 11.0539 10.751C11.057 10.751 11.0601 10.751 11.0637 10.7516L12.5554 10.9883C12.5732 10.9913 12.5879 11.0011 12.5971 11.0165C12.6584 11.1225 12.6995 11.2384 12.7204 11.3598C12.7302 11.4138 12.7345 11.4708 12.7345 11.5302C12.7345 12.0974 12.2728 12.559 11.705 12.5597Z" fill="white"></path><path d="M15.6769 9.50868C15.5561 8.14389 14.9308 6.87782 13.9161 5.94405C12.8953 5.00477 11.5709 4.4873 10.1859 4.4873C7.14611 4.4873 4.67283 6.96059 4.67283 10.0004C4.67283 11.0206 4.95424 12.0145 5.48704 12.8802L4.29883 15.5104L8.10318 15.1051C8.76472 15.3761 9.46489 15.5135 10.1853 15.5135C10.3747 15.5135 10.5691 15.5037 10.7641 15.4834C10.9357 15.465 11.1093 15.4381 11.2797 15.4037C13.8253 14.8893 15.6837 12.63 15.6984 10.0298V10.0004C15.6984 9.83485 15.691 9.66931 15.6763 9.50929L15.6769 9.50868ZM8.24971 13.9507L6.14491 14.1751L6.77335 12.7827L6.64766 12.6141C6.63846 12.6018 6.62926 12.5896 6.61884 12.5755C6.07317 11.8219 5.78501 10.9317 5.78501 10.001C5.78501 7.57431 7.75922 5.6001 10.1859 5.6001C12.4593 5.6001 14.3863 7.37383 14.5721 9.63804C14.5819 9.75944 14.5874 9.88145 14.5874 10.0016C14.5874 10.036 14.5868 10.0697 14.5862 10.1058C14.5396 12.1359 13.1215 13.8599 11.1375 14.2989C10.986 14.3326 10.8309 14.3584 10.6764 14.3749C10.5158 14.3933 10.3508 14.4025 10.1871 14.4025C9.60407 14.4025 9.03756 14.2897 8.50231 14.0665C8.44284 14.0426 8.38459 14.0169 8.33003 13.9905L8.25033 13.9519L8.24971 13.9507Z" fill="white"></path></svg>
+                  </a>
+                  <a href="https://www.facebook.com/waqt.2u" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                    <svg aria-hidden="true" fill="none" height="20" viewbox="0 0 20 20" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M18.7488 10.0003C18.7488 14.4196 15.473 18.0731 11.2176 18.666C10.8197 18.7212 10.4126 18.75 9.99939 18.75C9.5224 18.75 9.054 18.712 8.59787 18.6384C4.43193 17.9677 1.25 14.3552 1.25 10.0003C1.25 5.16777 5.16764 1.25 10 1.25C14.8324 1.25 18.75 5.16777 18.75 10.0003H18.7488Z" fill="#1D2939"></path><path d="M11.2182 8.27604V10.1822H13.5761L13.2027 12.7499H11.2182V18.6658C10.8203 18.721 10.4132 18.7498 9.99997 18.7498C9.52299 18.7498 9.05459 18.7118 8.59845 18.6382V12.7499H6.42383V10.1822H8.59845V7.84993C8.59845 6.40299 9.77129 5.22949 11.2188 5.22949V5.23072C11.2231 5.23072 11.2268 5.22949 11.2311 5.22949H13.5767V7.45018H12.044C11.5885 7.45018 11.2188 7.81989 11.2188 8.27543L11.2182 8.27604Z" fill="white"></path></svg>
+                  </a>
+                  <a href="https://www.tiktok.com/@waqt.2u" target="_blank" rel="noopener noreferrer" aria-label="TikTok">
+                    <svg aria-hidden="true" fill="none" height="20" viewbox="0 0 20 20" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M10.0199 1.25H9.98007C5.15859 1.25 1.25 5.15859 1.25 9.98007V10.0199C1.25 14.8414 5.15859 18.75 9.98007 18.75H10.0199C14.8414 18.75 18.75 14.8414 18.75 10.0199V9.98007C18.75 5.15859 14.8414 1.25 10.0199 1.25Z" fill="#1D2939"></path><path d="M14.2306 7.581V9.23333C13.9418 9.20513 13.5666 9.13953 13.1515 8.98748C12.6095 8.78883 12.2061 8.51722 11.9419 8.30692V11.6465L11.9351 11.6361C11.9394 11.7023 11.9419 11.7698 11.9419 11.8378C11.9419 13.4963 10.5924 14.8464 8.93334 14.8464C7.27426 14.8464 5.9248 13.4963 5.9248 11.8378C5.9248 10.1794 7.27426 8.82868 8.93334 8.82868C9.09581 8.82868 9.25522 8.84156 9.41095 8.86669V10.4951C9.26135 10.4418 9.10071 10.413 8.93334 10.413C8.14794 10.413 7.50847 11.0518 7.50847 11.8378C7.50847 12.6238 8.14794 13.2627 8.93334 13.2627C9.71873 13.2627 10.3582 12.6232 10.3582 11.8378C10.3582 11.8084 10.3576 11.779 10.3558 11.7495V5.25977H12.0069C12.013 5.39955 12.0185 5.54057 12.0246 5.68036C12.0357 5.95565 12.1338 6.2199 12.3048 6.43632C12.5053 6.69076 12.8014 6.98628 13.2171 7.22233C13.6065 7.44244 13.9719 7.53747 14.2306 7.58223V7.581Z" fill="white"></path></svg>
+                  </a>
+                </div>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+    </main>
+    <div id="site-footer">
+      <footer class="site-footer">
+        <div class="container footer-grid">
+          <div class="footer-brand">
+            <img src="../assets/branding/waqt-mark.svg" alt="WAQT وَقـت" />
+            <p>الوقت جزء من أسلوبك، والتفاصيل تصنع الفرق.</p>
+          </div>
+          <div class="footer-col">
+            <h3>روابط</h3>
+            <a href="about.html">من نحن</a
+            ><a href="policies.html">السياسات والشروط</a
+            ><a href="contact.html">تواصل معنا</a>
+          </div>
+          <div class="footer-col">
+            <h3>تواصل</h3>
+            <a href="mailto:waqt2u@gmail.com">waqt2u@gmail.com</a
+            ><a href="https://wa.me/201040288372">WhatsApp</a>
+          </div>
+        </div>
+        <div class="copyright">© 2026 WAQT | جميع الحقوق محفوظة</div>
+      </footer>
+    </div>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <div class="cart-overlay" id="cart-overlay" aria-hidden="true">
+      <aside
+        class="cart-drawer"
+        role="dialog"
+        aria-modal="true"
+        aria-label="سلة التسوق"
+      >
+        <div class="drawer-head">
+          <h2>سلة التسوق</h2>
+          <button class="drawer-close" id="close-cart" aria-label="إغلاق" type="button"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 18 18"><path fill="currentColor" d="M1.99.99c-.407 0-.773.247-.926.624-.153.377-.063.81.229 1.093L7.586 9l-6.293 6.293c-.261.25-.367.623-.275.974.091.35.365.624.715.715.35.092.723-.014.974-.275L9 10.414l6.293 6.293c.25.261.623.367.974.275.35-.091.624-.365.715-.715.092-.35-.014-.723-.275-.974L10.414 9l6.293-6.293c.296-.287.385-.727.224-1.107-.16-.38-.538-.622-.95-.61-.26.008-.507.117-.688.303L9 7.586 2.707 1.293C2.519 1.099 2.26.99 1.99.99z"></path></svg></button>
+        </div>
+        <div class="cart-items" id="cart-items"></div>
+        <div class="cart-total">
+          <span>الإجمالي</span><span id="cart-total">٠ ج.م.</span>
+        </div>
+        <button class="btn" id="checkout-btn">متابعة الشراء</button>
+        <p class="cart-drawer-demo-note">
+          واجهة تجريبية مستقلة — لا تتم معالجة مدفوعات.
+        </p>
+      </aside>
+    </div>
+    <script src="../js/catalog.js" defer></script>
+    <script src="../js/integrated-components.js" defer></script>
+    <script src="../js/contact-phone-countries.js" defer></script>
+    <script src="../js/main.js" defer></script>
+  </body>
+</html>
