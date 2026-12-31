@@ -11,7 +11,7 @@ An Arabic-first (RTL) watch storefront — a static HTML, CSS and JavaScript sit
 
 ## What is WAQT?
 
-WAQT (وَقْـت — "time") is the storefront for a watch brand, written entirely in hand-authored HTML, CSS and vanilla JavaScript. The interface is Arabic-first — `lang="ar" dir="rtl"` from the root, Cairo typography and EGP price formatting — and every asset (fonts, flags, product photos) is served locally, with no external requests. The site spans 31 pages and 370 files, split into 41 stylesheets and 11 scripts.
+WAQT ( وَقـت ) is the storefront for a watch brand, written entirely in hand-authored HTML, CSS and vanilla JavaScript. The interface is Arabic-first — `lang="ar" dir="rtl"` from the root, Cairo typography and EGP price formatting — and every asset (fonts, flags, product photos) is served locally, with no external requests. The site spans 31 pages and 370 files, split into 41 stylesheets and 11 scripts.
 
 ## Core Features
 
