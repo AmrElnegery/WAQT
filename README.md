@@ -1,4 +1,4 @@
-# WAQT — وَقْـت
+# WAQT — وَقـت
 
 An Arabic-first (RTL) watch storefront — a static HTML, CSS and JavaScript site with no build step.
 
